@@ -1,0 +1,1117 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data: blob:; font-src data: https://azure.assets.harvey.ai; connect-src 'none'; webrtc 'block'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none';" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#17253b">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Memoria">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<title>Memoria</title>
+<style>
+:root{color-scheme:light;--bg:#f4f6fb;--ink:#17253b;--muted:#647187;--accent:#116b61;--mint:#d9f4e9;--line:#dce1ea;--card:#fff;--soft:#f5f7fb;--shadow:0 12px 40px #17253b10;--fire:#e85d04;--gold:#d97706}
+[data-theme="dark"]{color-scheme:dark;--bg:#0f1726;--ink:#eaf0fa;--muted:#9aa7bd;--accent:#4fd1b5;--mint:#153835;--line:#25334a;--card:#172236;--soft:#1d2b44;--shadow:0 12px 40px #00000045;--fire:#ff8a3d;--gold:#fbbf24}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;transition:background .2s,color .2s}
+button,input,textarea,select{font:inherit}
+button{border:none;border-radius:14px;padding:13px 15px;font-weight:650;cursor:pointer;background:var(--ink);color:var(--bg);min-height:44px;touch-action:manipulation;transition:transform .08s,opacity .15s}
+button:active{transform:scale(.98)}
+button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid #62c6a9;outline-offset:2px}
+.outline{background:var(--card);color:var(--ink);border:1px solid var(--line)}
+.small{font-size:.875rem;padding:8px 13px}
+.full{width:100%}
+.danger{color:#a62339;background:#fff0f2}
+[data-theme="dark"] .danger{color:#ff9bab;background:#3c1822}
+.primary{background:var(--accent);color:#fff}
+[data-theme="dark"] .primary{color:#09211d}
+.primary:disabled,button:disabled{opacity:.45;cursor:default}
+header{max-width:760px;margin:auto;padding:calc(env(safe-area-inset-top) + 18px) 20px 12px;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.header-actions{display:flex;gap:8px;align-items:center}
+.brand{display:flex;align-items:center;gap:12px}
+.logo{height:46px;width:46px;border-radius:15px;display:grid;place-items:center;background:#17253b;color:#b4f1d7;font-weight:900;font-size:25px;box-shadow:0 5px 16px #17253b22}
+[data-theme="dark"] .logo{background:#243552;color:#66e3c4}
+h1,h2,h3,p{margin:0}
+h1{font-size:1.5rem;letter-spacing:-.05em;line-height:1.2}
+.brand p,.muted{color:var(--muted);font-size:.9rem}
+main{max-width:760px;margin:auto;padding:12px 20px calc(105px + env(safe-area-inset-bottom))}
+h2{font-size:1.35rem;line-height:1.2;letter-spacing:-.035em;margin:0 0 12px}
+h3{font-size:1.08rem;line-height:1.35}
+.hero{background:#17253b;color:#fff;border-radius:24px;padding:22px;box-shadow:var(--shadow);margin-bottom:20px;position:relative;overflow:hidden}
+[data-theme="dark"] .hero{background:linear-gradient(145deg,#1d2e4c,#132238);border:1px solid var(--line)}
+.hero .eyebrow,.hero .kicker{font-size:.78rem;color:#adebd1;letter-spacing:.06em;font-weight:800;text-transform:uppercase}
+.hero .big{font-size:3.2rem;font-weight:800;letter-spacing:-.06em;line-height:1.05;margin:6px 0}
+.hero .big.dailynum{font-size:2.4rem}
+.hero p{color:#d4deed}
+.hero button{margin-top:14px;background:#aee8ce;color:#0c453c;width:100%}
+.streak-strip{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.streak-pill{display:inline-flex;align-items:center;gap:6px;background:#ffffff1a;color:#fff;padding:6px 12px;border-radius:99px;font-size:.84rem;font-weight:700}
+.streak-pill.fire{background:#e85d0433;color:#ffd0a8}
+.streak-pill.xp{background:#32a68b33;color:#b4f1d7}
+.section-title{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px;gap:10px}
+.section-title h2{margin:0}
+.deck,.panel{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:16px;margin-bottom:12px;box-shadow:var(--shadow)}
+.deck{display:flex;gap:12px;align-items:center}
+.deck-icon{background:var(--mint);color:var(--accent);border-radius:14px;flex-shrink:0;width:44px;height:44px;display:grid;place-items:center;font-size:20px}
+.deck .info{flex:1;min-width:0}
+.deck h3{overflow-wrap:anywhere}
+.deck button{font-size:.84rem;padding:10px 12px}
+.badge{display:inline-block;font-size:.81rem;padding:3px 9px;border-radius:99px;background:var(--mint);color:var(--accent);font-weight:700}
+.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.row>*{flex:1}
+.stack{display:grid;gap:12px}
+.section{margin-bottom:24px}
+label{display:block;color:var(--ink);font-size:.9rem;font-weight:650;margin-bottom:10px}
+input,textarea,select{display:block;width:100%;margin-top:5px;border:1px solid var(--line);background:var(--card);border-radius:12px;color:var(--ink);padding:12px;font-size:16px}
+textarea{resize:vertical;min-height:94px}
+.flash{width:100%;min-height:260px;background:var(--card);border:1px solid var(--line);border-radius:24px;box-shadow:var(--shadow);color:var(--ink);text-align:left;padding:24px;display:flex;flex-direction:column;justify-content:space-between;gap:18px;margin:16px 0;white-space:pre-wrap;overflow-wrap:anywhere}
+.flash .side{font-size:.78rem;color:var(--accent);text-transform:uppercase;letter-spacing:.12em;font-weight:750}
+.flash .content{font-size:1.48rem;font-weight:700;line-height:1.4;letter-spacing:-.02em}
+.flash .hint,.flash .question{font-size:.9rem;font-weight:500;color:var(--muted)}
+.progressbar{height:8px;border-radius:20px;background:var(--line);overflow:hidden;margin:10px 0}
+.progressbar span{display:block;height:100%;background:#32a68b;border-radius:20px;transition:width .25s}
+.ratings{display:grid;grid-template-columns:repeat(4,1fr);gap:7px}
+.ratings button{padding:10px 3px;font-size:.78rem;line-height:1.3;background:var(--card);color:var(--ink);border:1px solid var(--line)}
+.ratings button[data-grade="0"]{background:#ffe5e8;color:#8f1b30}
+.ratings button[data-grade="2"]{background:#d9f4e9;color:#115e55}
+.ratings button[data-grade="3"]{background:#dbe9ff;color:#21476d}
+[data-theme="dark"] .ratings button[data-grade="0"]{background:#421c26;color:#ffadb9}
+[data-theme="dark"] .ratings button[data-grade="2"]{background:#143a34;color:#8ef0d4}
+[data-theme="dark"] .ratings button[data-grade="3"]{background:#193152;color:#9cc7ff}
+.ratings small{display:block;font-weight:500;font-size:.74rem;margin-top:3px}
+.empty{text-align:center;padding:28px 18px}
+.empty .symbol{font-size:44px;color:var(--accent)}
+.empty p{color:var(--muted);margin:8px 0 18px}
+.cardlist{display:grid;gap:8px}
+.cardrow{padding:12px;border-radius:12px;background:var(--soft);display:flex;gap:10px;align-items:center}
+.cardrow div{flex:1;min-width:0}
+.cardrow strong,.cardrow span{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cardrow span{color:var(--muted);font-size:.85rem}
+.cardrow button{flex-shrink:0;padding:8px 10px}
+.metrics{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.metric{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px;box-shadow:var(--shadow)}
+.metric b{display:block;font-size:1.9rem;color:var(--accent)}
+.chart{display:flex;align-items:flex-end;justify-content:space-between;gap:8px;height:140px;padding:10px 5px;margin:12px 0 0}
+.column{display:flex;flex:1;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;gap:3px;font-size:.78rem;color:var(--muted)}
+.bar{width:65%;max-width:35px;border-radius:8px 8px 3px 3px;background:#32a68b;min-height:3px}
+.heatmap{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;margin-top:12px}
+.heat-cell{aspect-ratio:1;border-radius:8px;background:var(--soft);border:1px solid var(--line);display:grid;place-items:center;font-size:.7rem;color:var(--muted)}
+.heat-cell.l1{background:#bfead8;color:#0e5248;border-color:#93d9be}
+.heat-cell.l2{background:#66cfa9;color:#083932;border-color:#3eb890}
+.heat-cell.l3{background:#116b61;color:#fff;border-color:#116b61}
+[data-theme="dark"] .heat-cell.l1{background:#18453f;color:#9decd8;border-color:#236158}
+[data-theme="dark"] .heat-cell.l2{background:#217a6b;color:#fff;border-color:#2c9a87}
+[data-theme="dark"] .heat-cell.l3{background:#4fd1b5;color:#07241f;border-color:#4fd1b5}
+.achievements{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:12px}
+.ach{padding:12px;border-radius:16px;border:1px solid var(--line);background:var(--soft);display:flex;gap:10px;align-items:center;opacity:.5}
+.ach.unlocked{opacity:1;background:var(--card);border-color:var(--accent)}
+.ach .ic{font-size:24px;flex-shrink:0}
+.ach strong{display:block;font-size:.9rem}
+.ach span{display:block;font-size:.78rem;color:var(--muted)}
+nav{position:fixed;bottom:0;left:0;right:0;display:grid;grid-template-columns:repeat(6,1fr);padding:8px max(6px,calc((100vw - 760px)/2)) calc(8px + env(safe-area-inset-bottom));background:var(--card);border-top:1px solid var(--line);z-index:5;box-shadow:0 -4px 24px #17253b0b}
+nav button{background:transparent;color:var(--muted);font-size:.69rem;padding:7px 2px;border-radius:13px;display:flex;flex-direction:column;align-items:center;gap:2px}
+nav button span{font-size:20px;line-height:1}
+nav button.selected{background:var(--mint);color:var(--accent)}
+dialog{border:none;border-radius:22px;padding:20px;max-width:min(480px,calc(100vw - 24px));width:100%;max-height:85dvh;overflow:auto;box-shadow:0 24px 70px #17253b4d;color:var(--ink);background:var(--card)}
+dialog::backdrop{background:#09111fbb}
+#modal-close{margin-top:12px}
+#toast{display:none;position:fixed;bottom:calc(95px + env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);max-width:calc(100vw - 30px);background:#17253b;color:#fff;border-radius:14px;padding:12px 18px;z-index:20;text-align:center;box-shadow:var(--shadow)}
+[data-theme="dark"] #toast{background:#4fd1b5;color:#08221e;font-weight:700}
+#toast.show{display:block}
+.note{font-size:.82rem;color:var(--muted);line-height:1.5;margin:10px 0}
+.pill{border-radius:99px;background:var(--soft);color:var(--muted);padding:4px 10px;font-size:.8rem;border:1px solid var(--line)}
+.install{font-size:.85rem;color:var(--muted);border-top:1px solid var(--line);padding-top:14px}
+.kicker{color:var(--accent);font-size:.77rem;letter-spacing:.09em;text-transform:uppercase;font-weight:800}
+.daily-line{display:flex;align-items:center;gap:12px;padding:12px 0;border-top:1px solid var(--line)}
+.daily-line:first-of-type{border:0}
+.daily-icon{width:42px;height:42px;border-radius:13px;background:var(--mint);display:grid;place-items:center;flex-shrink:0;font-size:20px}
+.daily-line .info{flex:1;min-width:0}
+.daily-line .info strong{display:block}
+.daily-line button{font-size:.82rem;padding:9px 12px}
+.daily-line .donecheck{color:var(--accent);font-weight:750}
+.topic-grid,.game-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:12px 0 20px}
+.topic-card,.game-tile{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:14px;box-shadow:var(--shadow);min-width:0;display:flex;flex-direction:column;justify-content:space-between;gap:10px}
+.topic-card .symbol,.game-tile .symbol{font-size:28px;line-height:1}
+.topic-card h3,.game-tile h3{font-size:1.02rem;overflow-wrap:anywhere}
+.topic-card .muted,.game-tile p{font-size:.83rem;color:var(--muted)}
+.topic-card button,.game-tile button{padding:10px 6px;font-size:.81rem}
+.topic-card .row{gap:6px;flex-wrap:nowrap}
+.topic-card .row button{min-width:0}
+.topic-chip{display:flex;align-items:center;gap:9px;border:1px solid var(--line);border-radius:12px;padding:10px 12px;color:var(--ink);font-weight:650;margin-bottom:8px}
+.topic-chip input{width:20px;height:20px;margin:0;accent-color:var(--accent)}
+.quizprompt{font-size:1.35rem;line-height:1.35;white-space:pre-wrap;overflow-wrap:anywhere;margin:12px 0 20px;letter-spacing:-.02em}
+.quizopts{display:grid;gap:10px}
+.quizopts button{background:var(--card);color:var(--ink);border:1px solid var(--line);text-align:left;font-size:1rem;padding:15px;min-height:54px}
+.quizopts button.selected-good{background:#d9f4e9;border-color:#32a68b;color:#0c5d4e;opacity:1}
+.quizopts button.selected-bad{background:#ffe5e8;border-color:#e3919e;color:#a62339;opacity:1}
+[data-theme="dark"] .quizopts button.selected-good{background:#143a34;color:#8ef0d4}
+[data-theme="dark"] .quizopts button.selected-bad{background:#421c26;color:#ffadb9}
+.quizopts button:disabled{opacity:1}
+.feedback{border-radius:14px;padding:14px;margin:15px 0;background:#e9f4ee;color:#175e50}
+.feedback.bad{background:#fff0f2;color:#8f1b30}
+[data-theme="dark"] .feedback{background:#143a34;color:#9df2d9}
+[data-theme="dark"] .feedback.bad{background:#421c26;color:#ffb4c0}
+.score-ring{display:grid;place-items:center;width:115px;height:115px;background:var(--mint);color:var(--accent);border-radius:50%;margin:12px auto;font-size:2rem;font-weight:800}
+.game-tools{display:flex;gap:8px;align-items:center;margin:10px 0}
+.game-tools button{flex:1;padding:9px 5px;font-size:.8rem}
+.sudoku-board{margin:12px auto;display:grid;grid-template-columns:repeat(9,minmax(0,1fr));border:2px solid var(--ink);max-width:440px;background:var(--ink);gap:0;aspect-ratio:1}
+.sudoku-board button{padding:0;aspect-ratio:1;border:0;border-bottom:1px solid #c7d0de;border-right:1px solid #c7d0de;min-width:0;min-height:0;border-radius:0;background:var(--card);color:#245b96;position:relative;font-size:clamp(16px,5vw,25px);font-weight:600;display:grid;place-items:center;line-height:1}
+[data-theme="dark"] .sudoku-board button{color:#88c0ff;border-color:#2b3b55}
+.sudoku-board button:nth-child(3n){border-right:2px solid var(--ink)}
+.sudoku-board button:nth-child(9n){border-right:0}
+.sudoku-board button:nth-child(n+19):nth-child(-n+27),.sudoku-board button:nth-child(n+46):nth-child(-n+54){border-bottom:2px solid var(--ink)}
+.sudoku-board button:nth-child(n+73){border-bottom:0}
+.sudoku-board button.given{color:var(--ink);font-weight:800;background:var(--soft)}
+.sudoku-board button.related{background:#e5f1fc}
+[data-theme="dark"] .sudoku-board button.related{background:#1c2f4a}
+.sudoku-board button.same{background:#d2eddf}
+[data-theme="dark"] .sudoku-board button.same{background:#18453f}
+.sudoku-board button.sel{background:#aee8ce;outline:2px solid var(--accent);outline-offset:-2px;z-index:1;color:#0a352e}
+.sudoku-board button.conflict{color:#b0203b;background:#ffdde4}
+[data-theme="dark"] .sudoku-board button.conflict{color:#ff9bab;background:#4a1b26}
+.sudoku-board .pencil{font-size:clamp(7px,2.4vw,11px);display:grid;width:90%;height:90%;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(3,1fr);color:var(--muted);align-items:center}
+.numpad{display:grid;grid-template-columns:repeat(9,1fr);gap:4px;max-width:440px;margin:10px auto}
+.numpad button{min-width:0;padding:0;min-height:42px;background:var(--soft);color:var(--ink);font-size:1.2rem;border:1px solid var(--line)}
+.mode-active{background:var(--accent)!important;color:#fff!important}
+.reaction-word{font-size:clamp(2rem,10vw,3rem);font-weight:900;letter-spacing:.05em;text-align:center;padding:30px 0}
+.memory-number{font-size:clamp(1.7rem,8vw,3rem);font-weight:800;letter-spacing:.15em;text-align:center;padding:26px 0}
+.memory-input{text-align:center;font-size:24px;letter-spacing:.15em}
+.matrix-grid{display:grid;gap:8px;max-width:340px;margin:16px auto;aspect-ratio:1}
+.matrix-cell{border-radius:14px;background:var(--soft);border:2px solid var(--line);min-height:0;padding:0;transition:background .15s,transform .1s}
+.matrix-cell.lit{background:var(--accent);border-color:var(--accent)}
+.matrix-cell.picked{background:#32a68b;border-color:#32a68b}
+.matrix-cell.wrong{background:#e04862;border-color:#e04862}
+.shorts-feed{height:calc(100dvh - 185px);min-height:440px;overflow-y:auto;scroll-snap-type:y mandatory;display:flex;flex-direction:column;gap:14px;padding-bottom:10px}
+.short-card{scroll-snap-align:start;flex:0 0 100%;min-height:100%;border-radius:26px;padding:24px;color:#fff;display:flex;flex-direction:column;justify-content:space-between;box-shadow:var(--shadow);position:relative}
+.short-top{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.short-cat{background:#ffffff24;padding:5px 12px;border-radius:99px;font-size:.82rem;font-weight:700}
+.short-body{margin:auto 0;padding:12px 0}
+.short-body h2{font-size:1.75rem;line-height:1.2;margin-bottom:14px;color:#fff}
+.short-body p{font-size:1.08rem;line-height:1.5;color:#eef6f4;margin-bottom:12px}
+.short-example{background:#00000028;border-radius:14px;padding:12px 14px;font-size:.93rem;color:#f3faf8}
+.short-actions{display:flex;gap:8px;flex-wrap:wrap}
+.short-actions button{flex:1;background:#ffffff24;color:#fff;border:1px solid #ffffff38;font-size:.86rem;padding:11px 10px}
+.short-actions button.liked{background:#fff;color:#17253b}
+.timebar{height:8px;background:var(--line);border-radius:20px;overflow:hidden}
+.timebar div{height:100%;background:#32a68b;transition:width .1s}
+.tagrow{display:flex;gap:6px;flex-wrap:wrap;margin:9px 0}
+.subtle-link{background:none;color:var(--accent);padding:3px 0;min-height:36px;font-size:.9rem;display:inline-block;text-decoration:none}
+.source-note{font-size:.76rem;color:var(--muted);margin:10px 0}
+.source-note a{color:var(--accent)}
+@media(min-width:680px){.topic-grid,.game-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:360px){header,main{padding-left:12px;padding-right:12px}.ratings{grid-template-columns:repeat(2,1fr)}.achievements{grid-template-columns:1fr}}
+
+</style>
+</head>
+<body>
+<header>
+  <div class="brand"><div class="logo">M</div><div><h1>Memoria</h1><p>Entrena · aprende · mejora.</p></div></div>
+  <div class="header-actions">
+    <button class="small outline" id="theme-toggle" aria-label="Cambiar tema" title="Modo oscuro / claro">☾</button>
+    <button class="small outline" id="backup">Copia</button>
+  </div>
+</header>
+<main id="main"></main>
+<nav aria-label="Navegación">
+  <button data-view="home" class="selected"><span aria-hidden="true">⌂</span>Hoy</button>
+  <button data-view="shorts"><span aria-hidden="true">▶</span>Shorts</button>
+  <button data-view="learn"><span aria-hidden="true">◈</span>Aprender</button>
+  <button data-view="train"><span aria-hidden="true">▦</span>Entrenar</button>
+  <button data-view="decks"><span aria-hidden="true">▤</span>Mazos</button>
+  <button data-view="stats"><span aria-hidden="true">▥</span>Progreso</button>
+</nav>
+<dialog id="modal"><div id="modal-body"></div><button id="modal-close" class="outline full">Cerrar</button></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<input id="csv-input" type="file" accept=".csv,.tsv,text/csv,text/tab-separated-values" hidden>
+<input id="json-input" type="file" accept=".json,application/json" hidden>
+<script>
+
+// Adaptador de guardado: Claude Artifacts (window.storage) -> localStorage -> memoria
+window.MEMORIA_LOCAL_ONLY = true;
+const MemoriaStore = (() => {
+  let mode = 'memory';
+  const hasClaude = typeof window !== 'undefined' && window.storage && typeof window.storage.get === 'function' && typeof window.storage.set === 'function';
+  let hasLS = false;
+  try { localStorage.setItem('__m_test', '1'); localStorage.removeItem('__m_test'); hasLS = true; } catch {}
+  if (hasClaude) mode = 'claude';
+  else if (hasLS) mode = 'localStorage';
+
+  function loadSync(key) {
+    if (hasLS) { try { return localStorage.getItem(key); } catch {} }
+    return null;
+  }
+  async function loadAsync(key) {
+    if (hasClaude) {
+      try {
+        const res = await window.storage.get(key);
+        if (res && typeof res.value === 'string') return res.value;
+      } catch {}
+    }
+    return loadSync(key);
+  }
+  function save(key, val) {
+    let ok = false;
+    if (hasLS) { try { localStorage.setItem(key, val); ok = true; } catch {} }
+    if (hasClaude) { try { window.storage.set(key, val); ok = true; } catch {} }
+    return ok;
+  }
+  function label() {
+    if (mode === 'claude') return 'Almacenamiento persistente de Claude (activo)';
+    if (mode === 'localStorage') return 'Guardado automático en este navegador (activo)';
+    return 'Solo sesión actual (usa Exportar JSON para conservar tus datos)';
+  }
+  return { mode, loadSync, loadAsync, save, label };
+})();
+
+(function(root,factory){const api=factory();if(typeof module==='object'&&module.exports)module.exports=api;else root.MemoryLogic=api;})(typeof globalThis!=='undefined'?globalThis:this,function(){
+const DAY=86400000, MIN=60000, id=()=>globalThis.crypto?.randomUUID?.()||Date.now().toString(36)+Math.random().toString(36).slice(2);
+const mkCard=(deck,front,back)=>({id:id(),deck,front,back,due:0,interval:0,ease:2.5,reps:0,lapses:0});
+function plan(card,grade,now=Date.now()){let interval=Number(card.interval)||0,ease=Number(card.ease)||2.5;let delay,days;
+ if(grade===0){days=0;delay=10*MIN;ease=Math.max(1.3,ease-.2);}
+ else if(grade===1){days=interval?Math.max(1,Math.round(interval*1.2)):1;delay=days*DAY;ease=Math.max(1.3,ease-.15);}
+ else if(grade===2){days=interval?Math.max(interval+1,Math.round(interval*ease)):1;delay=days*DAY;}
+ else{days=interval?Math.max(interval+2,Math.round(interval*ease*1.3)):4;delay=days*DAY;ease=Math.min(3.2,ease+.15);}
+ return {...card,interval:days,ease,due:now+delay,reps:(card.reps||0)+1,lapses:(card.lapses||0)+(grade===0?1:0),lastReviewed:now};}
+function dueCards(cards,deck=null,now=Date.now()){return cards.filter(c=>(!deck||c.deck===deck)&&c.due<=now).sort((a,b)=>(a.reps===0)-(b.reps===0)||a.due-b.due);}
+function parseCSV(input){let text=input.replace(/^\uFEFF/,'');let lines=[],cells=[],cell='',quote=false;let first=text.split(/\r?\n/)[0],counts=[',',';','\t','|'].map(d=>{let q=false,n=0;for(let ch of first){if(ch==='"')q=!q;else if(!q&&ch===d)n++;}return [d,n]});let delim=counts.sort((a,b)=>b[1]-a[1])[0][0];for(let i=0;i<text.length;i++){let c=text[i];if(c==='"'&&(quote||cell==='')){if(quote&&text[i+1]==='"'){cell+='"';i++;}else quote=!quote;}else if(c===delim&&!quote){cells.push(cell.trim());cell='';}else if((c==='\n'||c==='\r')&&!quote){if(c==='\r'&&text[i+1]==='\n')i++;cells.push(cell.trim());lines.push(cells);cells=[];cell='';}else cell+=c;}if(quote)throw Error('Comillas sin cerrar en el CSV.');if(cell||cells.length){cells.push(cell.trim());lines.push(cells);}lines=lines.filter(x=>x.some(Boolean));if(lines[0]&&/^(front|pregunta|anverso|t[eé]rmino)$/i.test(lines[0][0])&&/^(back|respuesta|reverso|definici[oó]n)$/i.test(lines[0][1]||''))lines.shift();return lines.filter(r=>r[0]&&r[1]).map(r=>[r[0],r[1]]);}
+function parseQuickText(input){
+  const lines=String(input||'').split(/\r?\n/).map(l=>l.trim()).filter(Boolean);
+  const out=[];
+  for(const line of lines){
+    const clean=line.replace(/^[-*•\d.)\s]+/,'');
+    let parts=null;
+    for(const sep of [' :: ',' | ',' -> ',' => ',' - ',': ']){
+      const idx=clean.indexOf(sep);
+      if(idx>1&&idx<clean.length-sep.length){parts=[clean.slice(0,idx).trim(),clean.slice(idx+sep.length).trim()];break;}
+    }
+    if(parts&&parts[0]&&parts[1])out.push(parts);
+  }
+  return out;
+}
+function dayKey(ts){const d=new Date(ts);return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');}
+function computeStreaks(timestamps,now=Date.now()){
+  const keys=[...new Set(timestamps.filter(Number.isFinite).map(dayKey))].sort();
+  if(!keys.length)return {current:0,best:0,activeToday:false,daysSet:new Set()};
+  const daysSet=new Set(keys);
+  const today=dayKey(now), yesterday=dayKey(now-DAY);
+  const activeToday=daysSet.has(today);
+  let best=1,run=1;
+  for(let i=1;i<keys.length;i++){
+    const prev=new Date(keys[i-1]+'T12:00:00').getTime();
+    const curr=new Date(keys[i]+'T12:00:00').getTime();
+    if(Math.round((curr-prev)/DAY)===1){run++;if(run>best)best=run;}else run=1;
+  }
+  let current=0;
+  let probe=activeToday?now:(daysSet.has(yesterday)?now-DAY:null);
+  while(probe!==null&&daysSet.has(dayKey(probe))){current++;probe-=DAY;}
+  return {current,best,activeToday,daysSet};
+}
+function levelFromXP(xp){
+  const total=Math.max(0,Math.floor(Number(xp)||0));
+  let level=1,needed=100,rem=total;
+  while(rem>=needed){rem-=needed;level++;needed=Math.round(needed*1.25);}
+  return {level,xp:total,current:rem,needed,pct:Math.round(rem/needed*100)};
+}
+function validBackup(s){return !!(s&&Array.isArray(s.decks)&&Array.isArray(s.cards)&&Array.isArray(s.logs)&&s.decks.every(d=>typeof d.id==='string'&&typeof d.name==='string')&&s.cards.every(c=>typeof c.id==='string'&&typeof c.front==='string'&&typeof c.back==='string'&&Number.isFinite(c.due)&&s.decks.some(d=>d.id===c.deck))&&s.logs.every(l=>Number.isFinite(l.time)&&Number.isInteger(l.grade)));}
+function csvString(cards){return cards.map(c=>[c.front,c.back].map(v=>'"'+v.replace(/"/g,'""')+'"').join(',')).join('\r\n')+'\r\n';}
+return {DAY,MIN,id,mkCard,plan,dueCards,parseCSV,parseQuickText,dayKey,computeStreaks,levelFromXP,validBackup,csvString};
+});
+
+'use strict';
+// Each question contains: [prompt, correct answer, distractor1, distractor2, distractor3, explanation]
+const CATALOG=[
+{id:'vocab',name:'Vocabulario avanzado',icon:'📚',desc:'Palabras precisas y expresiones cultas',questions:[
+['¿Qué significa «efímero»?','Pasajero o de breve duración','Eterno e inmutable','Difícil de comprender','Muy abundante','Algo efímero dura poco tiempo, como una flor que solo abre un día.'],
+['¿Qué significa «prolijo»?','Largo, dilatado o demasiado detallado','Escaso y breve','Rápido e improvisado','Desordenado','Un informe prolijo se extiende con exceso de detalles.'],
+['¿Qué significa «ubicuo»?','Que está presente en todas partes a la vez','Que no existe','Que cambia de forma','Que ocurre solo una vez','Viene del latín ubique («en todas partes»).'],
+['¿Qué significa «perspicaz»?','Agudo y capaz de notar detalles sutiles','Tímido o retraído','Lento para decidir','Falto de tacto','Una persona perspicaz capta rápido lo que otros pasan por alto.'],
+['¿Qué significa «resiliencia»?','Capacidad de adaptarse y recuperarse ante la adversidad','Resistencia al cambio','Falta de flexibilidad','Velocidad de aprendizaje','Se usa tanto en psicología como en ingeniería de sistemas.'],
+['¿Qué significa «pragmático»?','Centrado en lo práctico y en los resultados reales','Basado solo en la teoría','Excesivamente emotivo','Contrario a las normas','Un enfoque pragmático busca soluciones útiles y viables.'],
+['¿Qué significa «elocuente»?','Que habla o escribe con fluidez y fuerza persuasiva','Que guarda silencio','Que duda al expresarse','Que usa palabras inventadas','También se dice de un dato o gesto muy expresivo.'],
+['¿Qué significa «paradigma»?','Modelo, patrón o marco de referencia','Excepción aislada','Error de cálculo','Resumen final','Un cambio de paradigma transforma la forma habitual de entender un ámbito.'],
+['¿Qué significa «innocuo» (o inocuo)?','Que no hace daño','Que es muy tóxico','Que resulta desconocido','Que cuesta mucho dinero','Del latín innocuus: inofensivo.'],
+['¿Qué significa «sesgo»?','Inclinación o desviación sistemática en un juicio o dato','Equilibrio perfecto','Resultado definitivo','Prueba irrefutable','Reconocer sesgos cognitivos mejora la toma de decisiones.'],
+['¿Qué significa «corroborar»?','Dar mayor fuerza a una idea o hecho con pruebas','Desmentir por completo','Aplazar una decisión','Simplificar un texto','Corroborar confirma una hipótesis con nueva evidencia.'],
+['¿Qué significa «diligente»?','Cuidadoso, activo y rápido al ejecutar algo','Descuidado','Indiferente','Atrasado','Actuar con diligencia implica atención y prontitud.'],
+['¿Qué significa «suscitar»?','Provocar o despertar interés, debate o una reacción','Ocultar una prueba','Terminar una reunión','Corregir un error','Una propuesta puede suscitar dudas o entusiasmo.'],
+['¿Qué significa «ambivalente»?','Que presenta dos sentidos o sentimientos opuestos a la vez','Totalmente claro','Falto de valor','Imposible de medir','Sentir ambivalencia es tener emociones encontradas sobre algo.']
+]},
+{id:'culture',name:'Cultura general',icon:'💡',desc:'Imprescindibles del mundo, ciencia y sociedad',questions:[
+['¿Quién pintó «La noche estrellada»?','Vincent van Gogh','Claude Monet','Pablo Picasso','Salvador Dalí','Van Gogh la pintó en 1889 desde el sanatorio de Saint-Rémy.'],
+['¿Cuál es el planeta más grande del sistema solar?','Júpiter','Saturno','Neptuno','Tierra','Júpiter tiene más masa que todos los demás planetas juntos.'],
+['¿Qué idioma tiene más hablantes nativos en el mundo?','Chino mandarín','Inglés','Español','Árabe','El español ocupa el segundo puesto en hablantes nativos.'],
+['¿En qué ciudad se encuentra el Museo del Prado?','Madrid','Barcelona','Sevilla','Valencia','Fue inaugurado en 1819 y alberga obras de Velázquez y Goya.'],
+['¿Qué instrumento mide la presión atmosférica?','Barómetro','Termómetro','Anemómetro','Higrómetro','El anemómetro mide el viento y el higrómetro la humedad.'],
+['¿Qué escritor creó a Sherlock Holmes?','Arthur Conan Doyle','Agatha Christie','Edgar Allan Poe','Julio Verne','Apareció por primera vez en «Estudio en escarlata» (1887).'],
+['¿Cuál es el metal líquido a temperatura ambiente?','Mercurio','Plomo','Aluminio','Litio','El mercurio funde a −38,8 °C.'],
+['¿En qué año llegó el ser humano a la Luna?','1969','1961','1972','1965','El Apolo 11 alunizó el 20 de julio de 1969.'],
+['¿Cuántos huesos tiene aproximadamente el cuerpo humano adulto?','206','156','312','108','Al nacer hay cerca de 270, pero varios se fusionan al crecer.'],
+['¿Qué gas representa cerca del 78 % de la atmósfera terrestre?','Nitrógeno','Oxígeno','Dióxido de carbono','Argón','El oxígeno supone alrededor del 21 %.'],
+['¿Quién compuso la «Novena Sinfonía»?','Ludwig van Beethoven','Wolfgang Amadeus Mozart','Johann Sebastian Bach','Frédéric Chopin','La estrenó en Viena en 1824, ya completamente sordo.'],
+['¿Cuál es la unidad de medida de la frecuencia en el Sistema Internacional?','Hercio (Hz)','Julio (J)','Vatio (W)','Pascal (Pa)','Un hercio equivale a un ciclo por segundo.']
+]},
+{id:'history',name:'Historia y arte',icon:'🏛️',desc:'Civilizaciones, hitos y movimientos',questions:[
+['¿En qué año cayó el Muro de Berlín?','1989','1979','1991','1985','Cayó la noche del 9 de noviembre de 1989.'],
+['¿Qué civilización construyó Machu Picchu?','Inca','Maya','Azteca','Olmeca','Fue levantada en el siglo XV en los Andes peruanos.'],
+['¿Qué invento de Gutenberg transformó la difusión del conocimiento en el siglo XV?','La imprenta de tipos móviles','La brújula magnética','El telescopio refractor','La máquina de vapor','Abarató y aceleró radicalmente la producción de libros en Europa.'],
+['¿Qué tratado puso fin oficialmente a la Primera Guerra Mundial con Alemania?','Tratado de Versalles','Tratado de Westfalia','Tratado de Utrecht','Tratado de Tordesillas','Se firmó en junio de 1919 en el Palacio de Versalles.'],
+['¿A qué movimiento artístico pertenece «El Guernica»?','Cubismo y surrealismo','Barroco','Impresionismo','Neoclasicismo','Picasso lo pintó en 1937 en respuesta al bombardeo de Guernica.'],
+['¿Quién fue la primera persona en ganar dos Premios Nobel en distintas ciencias?','Marie Curie','Albert Einstein','Linus Pauling','Niels Bohr','Ganó el de Física (1903) y el de Química (1911).'],
+['¿En qué siglo comenzó el Renacimiento italiano?','Siglo XV','Siglo XII','Siglo XVIII','Siglo XIX','Florencia fue uno de sus principales centros culturales.'],
+['¿Qué imperio gobernó Constantinopla antes de 1453?','Imperio bizantino','Imperio otomano','Imperio austrohúngaro','Imperio persa','En 1453 fue conquistada por el Imperio otomano.'],
+['¿Qué arquitecto diseñó la Sagrada Familia de Barcelona?','Antoni Gaudí','Santiago Calatrava','Norman Foster','Le Corbusier','Gaudí asumió el proyecto en 1883 y le dedicó el resto de su vida.'],
+['¿Qué ruta histórica conectó China con el Mediterráneo durante siglos?','Ruta de la Seda','Ruta de las Especias','Camino Real','Ruta del Ámbar','Además de mercancías, facilitó el intercambio científico y cultural.']
+]},
+{id:'science',name:'Ciencia y naturaleza',icon:'🔬',desc:'Física, biología y mente humana',questions:[
+['¿Qué parte del cerebro es clave para consolidar recuerdos nuevos?','Hipocampo','Cerebelo','Bulbo raquídeo','Médula espinal','El sueño profundo ayuda al hipocampo a fijar lo aprendido.'],
+['¿Qué proceso permite a las plantas convertir luz solar en energía química?','Fotosíntesis','Fermentación','Ósmosis','Meiosis','Ocurre principalmente en los cloroplastos mediante la clorofila.'],
+['¿Cuál es la velocidad aproximada de la luz en el vacío?','300.000 km/s','30.000 km/s','3.000 km/s','150.000 km/s','Exactamente 299.792,458 km/s.'],
+['¿Qué molécula almacena la información genética en los seres vivos?','ADN','ATP','Hemoglobina','Colágeno','El ácido desoxirribonucleico se organiza en doble hélice.'],
+['¿Qué efecto explica que recordar activamente algo lo fija mejor que releerlo?','Efecto de práctica de recuperación','Efecto Doppler','Efecto placebo','Efecto invernadero','El repaso espaciado y los quizzes aprovechan este principio.'],
+['¿Cuál es el órgano más grande del cuerpo humano?','La piel','El hígado','El pulmón','El cerebro','La piel protege frente a patógenos y regula la temperatura.'],
+['¿Qué fuerza mantiene a los planetas en órbita alrededor del Sol?','Gravedad','Fuerza nuclear fuerte','Magnetismo terrestre','Fricción atmosférica','Descrita por Newton y refinada por la relatividad general de Einstein.'],
+['¿Qué tipo de célula sanguínea transporta el oxígeno?','Glóbulo rojo (eritrocito)','Plaqueta','Linfocito','Neurona','Lo hace gracias a la hemoglobina.'],
+['¿Qué es la neuroplasticidad?','Capacidad del cerebro para reorganizar conexiones al aprender','Rigidez de las neuronas','Pérdida de memoria con la edad','Velocidad del pulso cardíaco','Aprender habilidades nuevas refuerza rutas neuronales a cualquier edad.'],
+['¿Qué escala mide la acidez o alcalinidad de una disolución?','Escala de pH','Escala de Richter','Escala de Mohs','Escala Kelvin','Un pH de 7 es neutro, menor es ácido y mayor es básico.']
+]},
+{id:'geo',name:'Geografía',icon:'🌍',desc:'Capitales, mapas y mundo',questions:[
+['¿Cuál es la capital de Canadá?','Ottawa','Toronto','Vancouver','Montreal','Ottawa es la capital federal y Toronto la ciudad más poblada.'],
+['¿Qué cordillera separa la península ibérica del resto de Europa?','Pirineos','Alpes','Apeninos','Cárpatos','Los Pirineos se extienden entre España y Francia.'],
+['¿En qué continente está el desierto de Atacama?','América del Sur','África','Asia','Oceanía','Se sitúa principalmente en el norte de Chile.'],
+['¿Qué estrecho separa España y Marruecos?','Gibraltar','Ormuz','Bósforo','Malaca','Conecta el Atlántico y el Mediterráneo.'],
+['¿Cuál es la capital de Nueva Zelanda?','Wellington','Auckland','Christchurch','Dunedin','Wellington está en el extremo sur de la Isla Norte.'],
+['¿En qué país desemboca el río Danubio principalmente a través de su delta?','Rumanía','Austria','Hungría','Alemania','Su delta desemboca en el mar Negro y se comparte con Ucrania.'],
+['¿Qué país tiene frontera terrestre con Portugal?','España','Francia','Italia','Andorra','España es el único país con frontera terrestre con Portugal.'],
+['¿Qué océano baña la costa occidental de América del Sur?','Pacífico','Atlántico','Índico','Ártico','Chile, Perú, Ecuador y Colombia tienen costa pacífica.'],
+['¿Cuál es la capital de Marruecos?','Rabat','Casablanca','Marrakech','Fez','Rabat es la capital política.'],
+['¿En qué país están las ciudades de Gante y Brujas?','Bélgica','Países Bajos','Suiza','Luxemburgo','Ambas están en la región belga de Flandes.'],
+['¿Qué país ocupa la mayor parte de la isla de Borneo?','Indonesia','Filipinas','Tailandia','Vietnam','La isla se reparte entre Indonesia, Malasia y Brunéi.'],
+['¿Qué mar se encuentra entre Italia y los Balcanes?','Adriático','Báltico','Caspio','Rojo','El Adriático forma parte del Mediterráneo.']
+]},
+{id:'flags',name:'Banderas',icon:'🏳️',desc:'Reconoce países al instante',questions:[
+['¿De qué país es esta bandera? 🇳🇴','Noruega','Suecia','Dinamarca','Islandia','Noruega: cruz azul con borde blanco sobre rojo.'],
+['¿De qué país es esta bandera? 🇸🇪','Suecia','Finlandia','Noruega','Estonia','Suecia: cruz amarilla sobre azul.'],
+['¿De qué país es esta bandera? 🇮🇸','Islandia','Noruega','Finlandia','Dinamarca','Islandia: cruz roja con borde blanco sobre azul.'],
+['¿De qué país es esta bandera? 🇨🇿','Chequia','Eslovaquia','Eslovenia','Croacia','Chequia: blanco y rojo con un triángulo azul.'],
+['¿De qué país es esta bandera? 🇵🇹','Portugal','España','Italia','México','Portugal: verde y rojo con escudo sobre la unión.'],
+['¿De qué país es esta bandera? 🇨🇱','Chile','Cuba','Puerto Rico','Panamá','La estrella blanca aparece en un cuadrado azul.'],
+['¿De qué país es esta bandera? 🇨🇴','Colombia','Ecuador','Venezuela','Bolivia','La franja amarilla ocupa la mitad superior.'],
+['¿De qué país es esta bandera? 🇺🇾','Uruguay','Argentina','Paraguay','Grecia','Tiene nueve franjas y el Sol de Mayo.'],
+['¿De qué país es esta bandera? 🇯🇵','Japón','Corea del Sur','Bangladés','China','Disco rojo sobre fondo blanco.'],
+['¿De qué país es esta bandera? 🇰🇪','Kenia','Etiopía','Nigeria','Tanzania','Escudo masái y franjas negras, rojas y verdes.'],
+['¿De qué país es esta bandera? 🇻🇳','Vietnam','China','Camboya','Laos','Una estrella amarilla sobre fondo rojo.'],
+['¿De qué país es esta bandera? 🇳🇵','Nepal','Bután','India','Sri Lanka','Su forma característica está compuesta por dos triángulos.'],
+['¿Qué entidad representa esta bandera? 🇪🇺','Unión Europea','Suiza','Australia','Nueva Zelanda','Es la bandera de la UE, no la de un país.']
+]},
+{id:'energy',name:'Energías renovables',icon:'⚡',desc:'PV, eólica, BESS y operación',questions:[
+['¿Qué diferencia hay entre MW y MWh?','Potencia y energía','Energía y potencia','Tensión e intensidad','Potencia y frecuencia','1 MW durante 1 h equivale a 1 MWh.'],
+['¿Qué hace un inversor fotovoltaico?','Convierte corriente continua en alterna','Genera radiación solar','Almacena energía químicamente','Aumenta la irradiación','La salida AC permite alimentar instalaciones o la red.'],
+['¿Qué mide el factor de capacidad?','Energía real frente a la máxima teórica','Disponibilidad contractual únicamente','Eficiencia del transformador','Potencia reactiva','Compara la producción con operar a potencia nominal todo el periodo.'],
+['Una batería de 25 MW y 100 MWh utilizables, ¿qué duración tiene a potencia máxima?','4 h','2 h','0,25 h','8 h','Duración = energía / potencia = 100 / 25.'],
+['¿Qué es el clipping fotovoltaico?','Limitación de potencia por el inversor','Suciedad de módulos','Desconexión por viento','Degradación de la batería','Ocurre cuando la potencia DC utilizable supera el límite AC del inversor.'],
+['Un parque de 50 MW produce 100 GWh al año. En 8.760 h, ¿cuál es su factor de capacidad aproximado?','22,8 %','50 %','11,4 %','43,8 %','100.000 MWh / (50 MW × 8.760 h) = 22,8 %.'],
+['¿Qué componente de una turbina orienta la góndola al viento?','Sistema de yaw','Sistema de pitch','Rotor del generador','Convertidor','El yaw ajusta la orientación de la góndola.'],
+['¿Qué regula el pitch en una pala eólica?','El ángulo de la pala','La tensión de red','La temperatura del aceite','La altura de la torre','El ángulo controla la captación y las cargas aerodinámicas.'],
+['¿Qué es el curtailment?','Limitación intencionada de producción','Pérdida de potencia por suciedad','Una inspección preventiva','Un incremento de producción','Puede deberse a restricciones de red u órdenes económicas.'],
+['Si el rendimiento de ida y vuelta AC de una batería es 85 %, ¿cuánto hay que cargar para entregar 100 MWh?','117,65 MWh','85 MWh','100 MWh','115 MWh','100 / 0,85 = 117,65 MWh, en condiciones del rendimiento supuesto.'],
+['¿Qué describe un PPA?','Contrato de compraventa de energía','Permiso de construcción','Ensayo dieléctrico','Plan de mantenimiento','Un Power Purchase Agreement fija las reglas comerciales de suministro.'],
+['¿Qué compara el LCOE?','Coste nivelado de generación por unidad de energía','Coste de capital por MW únicamente','Margen diario de batería','Disponibilidad del SCADA','Relaciona costes descontados y energía descontada durante la vida del proyecto.']
+]},
+{id:'pharma',name:'Pharma',icon:'🧪',desc:'Industria, calidad y desarrollo',questions:[
+['¿Qué significa API en fabricación farmacéutica?','Principio activo farmacéutico','Etiqueta del envase','Informe anual de ventas','Protocolo de transporte','Active Pharmaceutical Ingredient: componente responsable de la actividad farmacológica.'],
+['¿Qué significa GMP?','Buenas prácticas de fabricación','Gestión de precios minoristas','Medición de presión','Garantía de comercialización','Good Manufacturing Practice: prácticas para asegurar fabricación y control consistentes.'],
+['¿Qué disciplina estudia cómo el cuerpo absorbe y elimina un fármaco?','Farmacocinética','Farmacodinámica','Epidemiología','Química inorgánica','La farmacocinética se centra en absorción, distribución, metabolismo y excreción.'],
+['¿Qué estudia la farmacodinámica?','Efectos del fármaco en el organismo','Logística de almacén','La patente exclusivamente','El coste de producción','Estudia los efectos y mecanismos de acción.'],
+['¿Qué suele priorizar la fase I de investigación clínica?','Seguridad y tolerabilidad inicial','Publicidad','Distribución comercial','Estudios de precios','En fase I se obtiene información inicial sobre seguridad y tolerabilidad.'],
+['¿Qué suele evaluar la fase III?','Eficacia y seguridad en una población mayor','Solo la formulación del envase','Exclusivamente el nombre comercial','El stock de farmacia','Los estudios amplían la evidencia de eficacia y seguridad.'],
+['¿Qué es la farmacovigilancia?','Detección y evaluación de riesgos relacionados con medicamentos','Promoción comercial','Envasado automático','Cálculo de costes logísticos','Es la disciplina de seguimiento de seguridad de medicamentos.'],
+['¿Qué es CAPA en un sistema de calidad?','Acciones correctivas y preventivas','Informe de precios de activos','Pago a proveedores','Cálculo de dosificación','Identifica y aborda las causas de problemas de calidad.']
+]},
+{id:'analysis',name:'Trabajo y análisis',icon:'📊',desc:'Finanzas, datos y criterio profesional',questions:[
+['¿Qué es un coste hundido?','Un coste pasado irrecuperable','Un coste futuro evitable','Un ingreso recurrente','Una provisión para impuestos','No debe determinar por sí solo la decisión incremental futura.'],
+['¿Qué diferencia CAPEX de OPEX?','Inversión en activos frente a gastos operativos','Ingresos frente a impuestos','Deuda frente a acciones','Costes fijos frente a variables','La clasificación concreta depende de las reglas contables aplicables.'],
+['¿Qué significa NPV o VAN?','Valor actual neto','Valor anual nominal','Volumen activo neto','Variación de activos nuevos','Descuenta flujos de caja y resta o incorpora la inversión según su calendario.'],
+['¿Qué muestra un análisis de sensibilidad?','El impacto de variar supuestos','Una predicción exacta del futuro','El organigrama','El valor de una sola factura','Permite ver qué variables dominan los resultados.'],
+['¿Qué significa KPI?','Indicador clave de desempeño','Precio de compra','Inventario de repuestos','Contrato de financiación','Debe vincularse a una decisión o resultado medible.'],
+['Si el coste baja de 100 a 80, ¿cuál es la reducción porcentual?','20 %','25 %','80 %','10 %','(100 − 80) / 100 = 20 %.'],
+['Si un importe sube de 80 a 100, ¿cuál es el aumento porcentual?','25 %','20 %','80 %','10 %','(100 − 80) / 80 = 25 %. La base de comparación cambia el resultado.'],
+['¿Qué es una correlación?','Medida de asociación entre variables','Prueba automática de causalidad','Diferencia entre ingresos y costes','Una estimación de inflación','Dos variables correlacionadas no implican que una cause la otra.'],
+['¿Qué valor es menos sensible a extremos en una muestra: media o mediana?','Mediana','Media','Ambos siempre igual','Ninguno existe','La mediana es el valor central ordenado.'],
+['¿Qué es un cuello de botella?','El recurso que limita el rendimiento del sistema','Un coste hundido','Un índice de bolsa','Una reunión de seguimiento','Aumentar otros recursos no elimina necesariamente esa restricción.']
+]}
+];
+
+// Shorts: vertical swipeable bite-sized general culture, vocabulary, and memory pills
+const SHORTS=[
+{id:'sh-1',cat:'Vocabulario',icon:'📚',accent:'#116b61',hook:'Palabra del día: Efímero',body:'Algo efímero dura muy poco tiempo. Viene del griego ephḗmeros («de un solo día»).',example:'Ejemplo: «El éxito viral suele ser efímero si no se apoya en constancia».',cardQ:'¿Qué significa «efímero» y cuál es su origen?',cardA:'Pasajero o de muy breve duración. Proviene del griego ephḗmeros («de un solo día»).'},
+{id:'sh-2',cat:'Cerebro y memoria',icon:'🧠',accent:'#245b96',hook:'Por qué olvidar te ayuda a recordar',body:'Cuando te cuesta recuperar un dato justo antes de olvidarlo, el cerebro refuerza esa conexión mucho más que al releerlo.',example:'Ese es el principio del repaso espaciado que usa Memoria.',cardQ:'¿Por qué el repaso espaciado funciona mejor que releer?',cardA:'Porque esforzarse en recuperar un recuerdo justo antes de olvidarlo fortalece la huella de memoria.'},
+{id:'sh-3',cat:'Geografía',icon:'🌍',accent:'#1f6f54',hook:'Canberra fue una solución de compromiso',body:'Sídney y Melbourne disputaban ser la capital de Australia. En 1908 decidieron construir una capital nueva entre ambas: Canberra.',example:'Algo similar ocurrió con Ottawa en Canadá y Brasilia en Brasil.',cardQ:'¿Por qué Canberra es la capital de Australia y no Sídney o Melbourne?',cardA:'Porque se creó como solución de compromiso entre ambas ciudades rivales.'},
+{id:'sh-4',cat:'Historia',icon:'🏛️',accent:'#7a4b1f',hook:'Oxford es más antigua que el Imperio azteca',body:'La enseñanza en Oxford comenzó hacia 1096, mientras que Tenochtitlán fue fundada en 1325, más de dos siglos después.',example:'Comparar líneas temporales ayuda a situar mejor los siglos.',cardQ:'¿Qué es más antiguo: la Universidad de Oxford o la fundación de Tenochtitlán?',cardA:'La Universidad de Oxford (hacia 1096), más de dos siglos antes que Tenochtitlán (1325).'},
+{id:'sh-5',cat:'Vocabulario',icon:'📚',accent:'#5a3586',hook:'Palabra del día: Perspicaz',body:'Describe a alguien con agudeza mental para advertir detalles que otros no ven. No significa «desconfiado», sino «observador y lúcido».',example:'Ejemplo: «Su comentario perspicaz destapó el fallo del contrato».',cardQ:'¿Qué significa «perspicaz»?',cardA:'Agudo y lúcido, capaz de percibir detalles sutiles que otros pasan por alto.'},
+{id:'sh-6',cat:'Ciencia',icon:'🔬',accent:'#1d5d7a',hook:'El efecto Stroop entrena el control inhibitorio',body:'Leer palabras es un proceso automático. Cuando el color de la tinta contradice la palabra, tu corteza prefrontal frena el impulso automático.',example:'Puedes practicarlo cada día en la pestaña Entrenar.',cardQ:'¿Qué capacidad entrena el efecto Stroop?',cardA:'La atención selectiva y el control inhibitorio frente a respuestas automáticas.'},
+{id:'sh-7',cat:'Cultura general',icon:'💡',accent:'#8a2c44',hook:'El país con más husos horarios es Francia',body:'Gracias a sus territorios de ultramar repartidos por varios océanos, Francia abarca 12 husos horarios distintos, por delante de Rusia y Estados Unidos.',example:'En Europa continental, sin embargo, usa solo uno (CET/CEST).',cardQ:'¿Qué país abarca más husos horarios en el mundo?',cardA:'Francia, con 12 husos horarios gracias a sus territorios de ultramar.'},
+{id:'sh-8',cat:'Vocabulario',icon:'📚',accent:'#116b61',hook:'Palabra del día: Prolijo',body:'Aunque a veces se confunde con «ordenado», en español estándar «prolijo» significa demasiado extenso o minucioso hasta resultar pesado.',example:'Ejemplo: «Pidió un resumen ejecutivo en lugar de una nota prolija».',cardQ:'¿Qué significa «prolijo» en español estándar?',cardA:'Largo, dilatado o excesivamente detallado.'},
+{id:'sh-9',cat:'Ciencia',icon:'🔬',accent:'#245b96',hook:'La luz del Sol tarda 8 minutos en llegar',body:'La distancia media entre la Tierra y el Sol es de unos 150 millones de kilómetros. A 300.000 km/s, vemos siempre al Sol como era hace 8 minutos y 20 segundos.',example:'Con estrellas lejanas, mirar el cielo es mirar el pasado.',cardQ:'¿Cuánto tarda la luz del Sol en llegar a la Tierra?',cardA:'Aproximadamente 8 minutos y 20 segundos.'},
+{id:'sh-10',cat:'Trabajo y análisis',icon:'📊',accent:'#1f6f54',hook:'Bajar un 20 % y subir un 20 % no te devuelve al inicio',body:'Si algo cuesta 100 y baja un 20 %, queda en 80. Para volver a 100 necesitas subir un 25 %, porque ahora la base es más pequeña.',example:'Un clásico error en finanzas y porcentajes encadenados.',cardQ:'Si un valor cae un 20 %, ¿qué porcentaje debe subir para recuperar su nivel inicial?',cardA:'Un 25 %, porque el aumento se calcula sobre la nueva base reducida (80).'},
+{id:'sh-11',cat:'Vocabulario',icon:'📚',accent:'#7a4b1f',hook:'Palabra del día: Ubicuo',body:'Significa que está presente en todas partes al mismo tiempo. Muy útil para hablar de tecnología, normas o fenómenos cotidianos.',example:'Ejemplo: «Los códigos QR se han vuelto ubicuos en pocos años».',cardQ:'¿Qué significa «ubicuo»?',cardA:'Que está presente en todas partes a la vez.'},
+{id:'sh-12',cat:'Historia',icon:'🏛️',accent:'#5a3586',hook:'Cleopatra vivió más cerca del iPhone que de las pirámides',body:'La Gran Pirámide de Guiza se construyó hacia el 2560 a. C. Cleopatra vivió hacia el 30 a. C., unos 2.500 años después, frente a los poco más de 2.000 años hasta hoy.',example:'El Antiguo Egipto duró tanto que tuvo su propia «arqueología».',cardQ:'¿Vivió Cleopatra más cerca de la construcción de la Gran Pirámide o de la actualidad?',cardA:'Más cerca de la actualidad (unos 2.050 años frente a unos 2.530 años hasta la Gran Pirámide).'}
+];
+
+// Preset topic packs for the custom deck generator (works 100% offline too)
+const TOPIC_PACKS={
+  ingles:[
+    ['Actually (falso amigo)','En realidad / de hecho (no «actualmente»)'],
+    ['Eventually','Finalmente / con el tiempo (no «eventualmente»)'],
+    ['Sensible','Sensato / razonable (no «sensible»)'],
+    ['Comprehensive','Completo / exhaustivo (no «comprensivo»)'],
+    ['Resume (verbo)','Reanudar / continuar (no «resumir»)'],
+    ['To leverage','Aprovechar / potenciar un recurso'],
+    ['Trade-off','Compromiso o equilibrio entre dos ventajas opuestas'],
+    ['Benchmark','Referencia o estándar de comparación']
+  ],
+  finanzas:[
+    ['EBITDA','Beneficio antes de intereses, impuestos, depreciaciones y amortizaciones'],
+    ['WACC','Coste medio ponderado del capital'],
+    ['TIR (IRR)','Tasa interna de retorno que hace el VAN igual a cero'],
+    ['Apalancamiento','Uso de deuda para financiar una inversión y amplificar rentabilidad y riesgo'],
+    ['Fondo de maniobra','Activo corriente menos pasivo corriente'],
+    ['Liquidez','Facilidad con la que un activo se convierte en efectivo sin perder valor']
+  ],
+  derecho:[
+    ['Buena fe contractual','Deber de actuar con lealtad y honestidad en la negociación y ejecución'],
+    ['Fuerza mayor','Suceso imprevisible o inevitable que exonera de responsabilidad'],
+    ['Cláusula penal','Indemnización pactada de antemano para el caso de incumplimiento'],
+    ['Due diligence','Proceso de revisión legal, financiera o técnica previo a una operación'],
+    ['Responsabilidad solidaria','Cualquier deudor responde por la totalidad de la deuda frente al acreedor'],
+    ['Novación','Modificación o extinción de una obligación sustituyéndola por otra']
+  ],
+  vocabulario:[
+    ['Ineludible','Que no se puede evitar ni eludir'],
+    ['Someramente','De manera breve, superficial o por encima'],
+    ['Paliar','Mitigar o suavizar un daño o problema'],
+    ['Dirimir','Resolver o zanjar una controversia'],
+    ['Escueto','Breve, conciso y sin adornos'],
+    ['Fehaciente','Que hace fe o demuestra algo de forma indiscutible']
+  ],
+  ia:[
+    ['Token','Unidad mínima de texto (palabra o fragmento) que procesa un modelo de lenguaje'],
+    ['Alucinación','Respuesta generada con apariencia segura pero falsa o sin respaldo'],
+    ['RAG','Generación aumentada por recuperación: buscar documentos antes de responder'],
+    ['Ventana de contexto','Cantidad máxima de texto que un modelo puede atender a la vez'],
+    ['Temperatura','Parámetro que controla el grado de creatividad o aleatoriedad de la salida'],
+    ['Fine-tuning','Ajuste adicional de un modelo preentrenado con datos específicos']
+  ]
+};
+
+if(typeof module==='object')module.exports={CATALOG,SHORTS,TOPIC_PACKS};
+
+(function(root,factory){const api=factory();if(typeof module==='object'&&module.exports)module.exports=api;else root.Games=api;})(typeof globalThis!=='undefined'?globalThis:this,function(){
+const shuffle=(a,rng=Math.random)=>{let b=[...a];for(let i=b.length-1;i>0;i--){let j=Math.floor(rng()*(i+1));[b[i],b[j]]=[b[j],b[i]]}return b};
+const range=n=>Array.from({length:n},(_,i)=>i);
+const neighbors=Array.from({length:81},(_,i)=>range(81).filter(j=>j!==i&&(Math.floor(j/9)===Math.floor(i/9)||j%9===i%9||(Math.floor(Math.floor(j/9)/3)===Math.floor(Math.floor(i/9)/3)&&Math.floor(j%9/3)===Math.floor(i%9/3)))));
+function countSolutions(input,limit=2){let grid=[...input],count=0;function search(){if(count>=limit)return;let idx=-1,opts=null;for(let i=0;i<81;i++)if(!grid[i]){let taken=new Set(neighbors[i].map(j=>grid[j]));let can=range(9).map(n=>n+1).filter(n=>!taken.has(n));if(!can.length)return;if(!opts||can.length<opts.length){idx=i;opts=can;if(can.length===1)break;}}if(idx===-1){count++;return;}for(let n of opts){grid[idx]=n;search();grid[idx]=0;if(count>=limit)return;}}search();return count;}
+function generate(level,rng=Math.random){const targets={easy:40,medium:34,hard:28};const group=()=>shuffle([0,1,2],rng).flatMap(g=>shuffle([0,1,2],rng).map(n=>g*3+n));const rows=group(),cols=group(),digits=shuffle(range(9).map(n=>n+1),rng);const answer=rows.flatMap(r=>cols.map(c=>digits[(r*3+Math.floor(r/3)+c)%9]));const givens=[...answer];let clues=81;for(let i of shuffle(range(81),rng)){if(clues<=targets[level])break;let v=givens[i];givens[i]=0;if(countSolutions(givens,2)!==1)givens[i]=v;else clues--;}return {level,givens,answer,cells:[...givens],notes:Array.from({length:81},()=>[]),elapsed:0,hints:0,done:false,clues};}
+function isSolved(g){return g.length===81&&g.every((n,i)=>n>=1&&n<=9&&neighbors[i].every(j=>g[j]!==n))}
+function conflicts(g){return g.map((n,i)=>n!==0&&neighbors[i].some(j=>g[j]===n));}
+function generateMatrix(level,rng=Math.random){
+  const size=level<=3?3:level<=7?4:5;
+  const count=Math.min(size*size-2,level+2);
+  const targets=shuffle(range(size*size),rng).slice(0,count).sort((a,b)=>a-b);
+  return {level,size,targets};
+}
+return {shuffle,range,neighbors,countSolutions,generate,isSolved,conflicts,generateMatrix};
+});
+
+'use strict';
+const L=MemoryLogic, KEY='memoria-v1', THEME_KEY='memoria-theme', main=document.querySelector('#main'), dlg=document.querySelector('#modal'), mb=document.querySelector('#modal-body');
+const $=sel=>document.querySelector(sel);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function seed(){
+  const d1=L.id(), d2=L.id();
+  let rows=[
+    ['¿Cuál es la capital de Australia?','Canberra'],
+    ['¿Quién escribió La divina comedia?','Dante Alighieri'],
+    ['¿Cuál es el elemento químico más abundante del universo?','Hidrógeno'],
+    ['¿En qué año cayó Constantinopla?','1453'],
+    ['¿Cuál es el lago más profundo del mundo?','Lago Baikal']
+  ];
+  let vocab=[
+    ['Efímero','Pasajero o de muy breve duración.'],
+    ['Perspicaz','Agudo y capaz de notar detalles sutiles.'],
+    ['Ubicuo','Presente en todas partes a la vez.'],
+    ['Prolijo','Largo, dilatado o demasiado detallado.']
+  ];
+  return {version:2,decks:[{id:d1,name:'Cultura general'},{id:d2,name:'Vocabulario clave'}],cards:[...rows.map(r=>L.mkCard(d1,...r)),...vocab.map(r=>L.mkCard(d2,...r))],logs:[]};
+}
+let state;try{state=JSON.parse(MemoriaStore.loadSync(KEY)||'null');if(!L.validBackup(state))state=seed()}catch{state=seed()}
+let view='home',activeDeck=null,session=null,shown=false,manageDeck=state.decks[0]?.id||null,toastTimer,importTarget=null;
+function save(){const ok=MemoriaStore.save(KEY,JSON.stringify(state));if(!ok&&MemoriaStore.mode==='memory')return false;return true}
+save();
+
+// Theme toggle (light/dark)
+function applyTheme(t){
+  document.documentElement.dataset.theme=t;
+  const btn=$('#theme-toggle');
+  if(btn)btn.textContent=t==='dark'?'☀':'☾';
+  try{localStorage.setItem(THEME_KEY,t)}catch{}
+}
+applyTheme((()=>{try{return localStorage.getItem(THEME_KEY)||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light')}catch{return 'light'}})());
+if($('#theme-toggle'))$('#theme-toggle').onclick=()=>applyTheme(document.documentElement.dataset.theme==='dark'?'light':'dark');
+
+// Register Service Worker for offline PWA support
+if('serviceWorker' in navigator && location.protocol!=='file:'){
+  window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}));
+}
+
+function toast(t){const el=$('#toast');el.textContent=t;el.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>el.classList.remove('show'),3500)}
+function modal(html){mb.innerHTML=html;if(!dlg.open)dlg.showModal()}
+$('#modal-close').onclick=()=>dlg.close();
+const deckName=id=>state.decks.find(d=>d.id===id)?.name||'Todos los mazos';
+const deckOptions=selected=>state.decks.map(d=>'<option value="'+esc(d.id)+'" '+(d.id===selected?'selected':'')+'>'+esc(d.name)+'</option>').join('');
+const todayLogs=()=>state.logs.filter(l=>new Date(l.time).toDateString()===new Date().toDateString());
+function changeView(v){if(typeof leaveAcademy==='function')leaveAcademy(v);view=v;document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('selected',b.dataset.view===({quiz:'learn',sudoku:'train',attention:'train',memory:'train',matrix:'train',manage:'decks',study:'decks'}[v]||v)));render()}
+document.querySelector('nav').addEventListener('click',e=>{const b=e.target.closest('button[data-view]');if(!b)return;if(b.dataset.view==='study'&&!session){activeDeck=null;startStudy(null)}else changeView(b.dataset.view)});
+function render(){
+  if(view==='home')renderDashboard();
+  else if(view==='shorts')renderShorts();
+  else if(view==='decks')renderHome();
+  else if(view==='study')renderStudy();
+  else if(view==='manage')renderManage();
+  else if(view==='learn')renderLearn();
+  else if(view==='train')renderTrain();
+  else if(view==='quiz')renderQuiz();
+  else if(view==='sudoku')renderSudoku();
+  else if(view==='attention')renderAttention();
+  else if(view==='memory')renderMemory();
+  else if(view==='matrix')renderMatrix();
+  else renderStats();
+}
+
+// Keyboard shortcuts for study and Sudoku
+document.addEventListener('keydown',e=>{
+  if(dlg.open||['INPUT','TEXTAREA','SELECT'].includes(document.activeElement?.tagName))return;
+  if(view==='study'){
+    if((e.code==='Space'||e.key==='Enter')&&!shown){e.preventDefault();shown=true;renderStudy();}
+    else if(shown&&['1','2','3','4'].includes(e.key)){e.preventDefault();grade(Number(e.key)-1);}
+  }else if(view==='sudoku'&&typeof setSudoku==='function'){
+    if(e.key>='1'&&e.key<='9'){e.preventDefault();setSudoku(Number(e.key));}
+    else if(e.key==='Backspace'||e.key==='Delete'||e.key==='0'){e.preventDefault();setSudoku(0);}
+  }
+});
+
+function renderHome(){
+  let due=L.dueCards(state.cards).length,newN=state.cards.filter(c=>c.reps===0).length;
+  main.innerHTML='<section class="hero"><div class="eyebrow">TU REPASO DE HOY</div><div class="big">'+due+'</div><p>'+(due?'tarjetas pendientes · '+newN+' nuevas':'¡Al día! Revisa cuando vuelvan a tocar.')+'</p><button id="review-all" '+(!due?'disabled':'')+'>Empezar repaso</button></section><div class="section-title"><h2>Mis mazos</h2><div class="header-actions"><button class="small outline" id="gen-deck">Generar mazo</button><button class="small outline" id="new-deck">Nuevo</button></div></div><section>'+state.decks.map(d=>{let cards=state.cards.filter(c=>c.deck===d.id),n=L.dueCards(cards).length;return '<article class="deck"><div class="deck-icon" aria-hidden="true">▤</div><div class="info"><h3>'+esc(d.name)+'</h3><div class="muted">'+cards.length+' tarjetas · <span class="badge">'+n+' pendientes</span></div></div><button data-study="'+esc(d.id)+'" '+(!n?'disabled':'')+'>Repasar</button></article>'}).join('')+(!state.decks.length?'<div class="panel empty"><p>Crea tu primer mazo.</p></div>':'')+'</section><div class="stack"><button class="outline full" id="personal-sync">Actualizar mazo personal</button><button class="outline full" id="add-cards">Añadir o importar tarjetas</button></div><p class="note">Tus tarjetas y avances se guardan en este dispositivo y funcionan sin conexión. Haz una copia de seguridad para pasarlos a otro dispositivo.</p><div class="install">En iPhone: abre Memoria en Safari y usa Compartir → Añadir a pantalla de inicio.</div>';
+  $('#personal-sync').onclick=()=>syncPersonal(true);
+  $('#review-all').onclick=()=>startStudy(null);
+  $('#new-deck').onclick=addDeck;
+  $('#gen-deck').onclick=openDeckGenerator;
+  $('#add-cards').onclick=()=>changeView('manage');
+  main.querySelectorAll('[data-study]').forEach(b=>b.onclick=()=>startStudy(b.dataset.study));
+}
+
+function openDeckGenerator(){
+  modal('<h2>Generar mazo por temática</h2><p class="note">Elige un paquete listo para estudiar o escribe tu propia temática y pega conceptos (uno por línea, separados por «:» o «|»).</p><form id="gen-form" class="stack"><label>Temática o nombre del mazo<input name="topic" placeholder="Ej. Inglés de negocios, Derecho mercantil, Astronomía..." required maxlength="80"></label><label>Paquete rápido opcional<select name="preset"><option value="">Crear desde mis notas o plantilla</option><option value="vocabulario">Vocabulario avanzado (6 tarjetas)</option><option value="ingles">Inglés profesional y falsos amigos (8 tarjetas)</option><option value="finanzas">Finanzas y valoración (6 tarjetas)</option><option value="derecho">Conceptos jurídicos clave (6 tarjetas)</option><option value="ia">Inteligencia artificial (6 tarjetas)</option></select></label><label>Notas o lista de términos (opcional)<textarea name="notes" placeholder="Ejemplo:\nResiliencia: Capacidad de adaptarse a la adversidad\nEBITDA | Beneficio operativo antes de intereses e impuestos"></textarea></label><button class="primary full">Crear mazo ahora</button></form>');
+  $('#gen-form').onsubmit=e=>{
+    e.preventDefault();
+    const f=new FormData(e.target);
+    const topicName=String(f.get('topic')||'').trim();
+    const preset=String(f.get('preset')||'');
+    const notes=String(f.get('notes')||'').trim();
+    if(!topicName)return;
+    let pairs=[];
+    if(preset && typeof TOPIC_PACKS==='object' && TOPIC_PACKS[preset]){
+      pairs.push(...TOPIC_PACKS[preset]);
+    }
+    if(notes){
+      pairs.push(...L.parseQuickText(notes));
+    }
+    if(!pairs.length){
+      // Create a helpful starter structure for the custom topic
+      pairs=[
+        ['¿Qué es «'+topicName+'» y cuál es su idea central?','Define con tus propias palabras el concepto principal de '+topicName+'.'],
+        ['¿Cuáles son los 3 principios clave de '+topicName+'?','Enumera las tres reglas o pilares que debes recordar siempre.'],
+        ['¿Cuál es el error más común al aplicar '+topicName+'?','Anota el fallo habitual que conviene evitar en la práctica.'],
+        ['Ejemplo práctico de '+topicName,'Escribe un caso real o ejemplo concreto para fijar el concepto.']
+      ];
+    }
+    const d={id:L.id(),name:topicName};
+    state.decks.push(d);
+    for(const [q,a] of pairs)state.cards.push(L.mkCard(d.id,q,a));
+    manageDeck=d.id;
+    if(typeof addXP==='function')addXP(15);
+    save();
+    dlg.close();
+    changeView('decks');
+    toast('Mazo «'+topicName+'» creado con '+pairs.length+' tarjetas (+15 XP)');
+  };
+}
+
+function startStudy(deck,practice=false){activeDeck=deck;let cards=practice?state.cards.filter(c=>!deck||c.deck===deck):L.dueCards(state.cards,deck);session={queue:cards.map(c=>c.id),initial:cards.length,done:0,correct:0,practice};shown=false;changeView('study')}
+function renderStudy(){
+  if(!session){startStudy(activeDeck);return;}
+  while(session.queue.length&&!state.cards.some(c=>c.id===session.queue[0]))session.queue.shift();
+  if(!session.queue.length){
+    let future=state.cards.filter(c=>(!activeDeck||c.deck===activeDeck)&&c.due>Date.now()).sort((a,b)=>a.due-b.due)[0],next=future?new Date(future.due).toLocaleString('es-ES',{dateStyle:'short',timeStyle:'short'}):'';
+    main.innerHTML='<h2>'+esc(deckName(activeDeck))+'</h2><div class="panel empty"><div class="symbol">✓</div><h2>'+(session.done?'¡Repaso completado!':'No hay tarjetas pendientes')+'</h2><p>'+(session.done?session.done+' repasadas · '+session.correct+' acertadas. ':'')+(next?'Próxima: '+esc(next)+'.':'')+'</p><div class="stack"><button id="back-home" class="primary">Volver a mis mazos</button><button id="practice" class="outline" '+(!state.cards.some(c=>!activeDeck||c.deck===activeDeck)?'disabled':'')+'>Practicar todas (sin cambiar fechas)</button></div></div>';
+    $('#back-home').onclick=()=>{session=null;changeView('decks')};
+    $('#practice').onclick=()=>startStudy(activeDeck,true);
+    return;
+  }
+  const c=state.cards.find(c=>c.id===session.queue[0]),progress=Math.round(session.done/Math.max(1,session.initial)*100);
+  const opts=['Otra vez','Difícil','Bien','Fácil'];
+  main.innerHTML='<div class="section-title"><h2>'+esc(deckName(c.deck))+'</h2><button class="small outline" id="exit-study">Salir</button></div><p class="muted">'+session.done+' / '+session.initial+' · '+(session.practice?'Práctica libre':'Repaso espaciado')+' · Atajos: Espacio y 1–4</p><div class="progressbar"><span style="width:'+progress+'%"></span></div><button id="flash" class="flash" aria-label="'+(shown?'Respuesta mostrada':'Mostrar respuesta')+'"><span class="side">'+(shown?'Respuesta':'Pregunta')+'</span>'+(shown?'<span class="question">'+esc(c.front)+'</span>':'')+'<span class="content">'+esc(shown?c.back:c.front)+'</span><span class="hint">'+(shown?'Elige cómo te ha ido':'Toca o pulsa Espacio para revelar')+'</span></button>'+(shown?'<div class="ratings">'+opts.map((name,i)=>{let p=L.plan(c,i),label=p.interval===0?'10 min':p.interval+' '+(p.interval===1?'día':'días');return '<button data-grade="'+i+'">'+name+'<small>'+(session.practice?'':label)+'</small></button>'}).join('')+'</div>':'<button id="reveal" class="primary full">Mostrar respuesta</button>')+'<p class="note">'+(session.practice?'La práctica libre no modifica tu calendario.':'Otra vez vuelve a estar pendiente en 10 minutos. Las respuestas correctas aparecen cada vez menos.')+'</p>';
+  $('#exit-study').onclick=()=>{session=null;changeView('decks')};
+  $('#flash').onclick=()=>{if(!shown){shown=true;renderStudy()}};
+  if($('#reveal'))$('#reveal').onclick=()=>{shown=true;renderStudy()};
+  main.querySelectorAll('[data-grade]').forEach(b=>b.onclick=()=>grade(Number(b.dataset.grade)));
+}
+function grade(g){
+  if(!shown||!session?.queue.length)return;
+  const cid=session.queue.shift();
+  let i=state.cards.findIndex(c=>c.id===cid);
+  if(i<0){renderStudy();return}
+  if(!session.practice){
+    const time=Date.now();
+    state.cards[i]=L.plan(state.cards[i],g,time);
+    state.logs.push({time,grade:g,deck:state.cards[i].deck});
+    if(typeof addXP==='function')addXP(g>=2?10:4);
+    save();
+  }
+  session.done++;
+  if(g>=2)session.correct++;
+  shown=false;
+  renderStudy();
+}
+function addDeck(){modal('<h2>Nuevo mazo</h2><form id="deck-form" class="stack"><label>Nombre<input name="name" placeholder="Ej. Inglés, Historia..." required maxlength="80"></label><button class="primary full">Crear mazo</button></form>');$('#deck-form').onsubmit=e=>{e.preventDefault();let name=new FormData(e.target).get('name').trim();if(!name)return;let d={id:L.id(),name};state.decks.push(d);manageDeck=d.id;save();dlg.close();changeView('manage');toast('Mazo creado')};}
+function renderManage(){
+  if(!state.decks.some(d=>d.id===manageDeck))manageDeck=state.decks[0]?.id||null;
+  let list=state.cards.filter(c=>c.deck===manageDeck);
+  main.innerHTML='<div class="section-title"><h2>Crear y editar</h2><div class="header-actions"><button id="gen-manage" class="small outline">Generar</button><button id="adddeck" class="small outline">Nuevo mazo</button></div></div>'+(!manageDeck?'<div class="panel empty"><p>Crea un mazo para añadir tarjetas.</p></div>':'<div class="panel"><label>Mazo<select id="choose">'+deckOptions(manageDeck)+'</select></label><div class="row"><button id="rename" class="small outline">Renombrar</button><button id="csvexport" class="small outline">Exportar CSV</button></div></div><div class="panel"><h3>Tarjeta nueva</h3><form id="card-form"><label>Pregunta<textarea name="front" placeholder="Escribe una pregunta" required></textarea></label><label>Respuesta<textarea name="back" placeholder="Escribe la respuesta" required></textarea></label><button class="primary full">Guardar tarjeta</button></form></div><div class="panel"><h3>Importar varias tarjetas</h3><p class="note">CSV o TSV de dos columnas, pregunta y respuesta. Se omiten tarjetas duplicadas.</p><button id="importcsv" class="outline full">Elegir archivo CSV o TSV</button></div><div class="section-title"><h2>Tarjetas ('+list.length+')</h2></div><label>Buscar<input id="search" placeholder="Pregunta o respuesta"></label><div id="cardlist" class="cardlist"></div><button id="delete-deck" class="danger full" style="margin-top:20px">Eliminar mazo</button>');
+  $('#adddeck').onclick=addDeck;
+  $('#gen-manage').onclick=openDeckGenerator;
+  if(!manageDeck)return;
+  $('#choose').onchange=e=>{manageDeck=e.target.value;renderManage()};
+  $('#rename').onclick=()=>renameDeck(manageDeck);
+  $('#csvexport').onclick=()=>download(deckName(manageDeck)+'.csv',L.csvString(list),'text/csv;charset=utf-8');
+  $('#card-form').onsubmit=e=>{e.preventDefault();let f=new FormData(e.target),q=f.get('front').trim(),a=f.get('back').trim();if(!q||!a)return;state.cards.push(L.mkCard(manageDeck,q,a));save();renderManage();toast('Tarjeta guardada')};
+  $('#importcsv').onclick=()=>{importTarget=manageDeck;$('#csv-input').click()};
+  $('#delete-deck').onclick=()=>deleteDeck(manageDeck);
+  $('#search').oninput=e=>showList(list,e.target.value);
+  showList(list,'');
+}
+function showList(list,filter){let q=filter.toLocaleLowerCase();let shown=list.filter(c=>(c.front+' '+c.back).toLocaleLowerCase().includes(q));$('#cardlist').innerHTML=shown.map(c=>'<div class="cardrow"><div><strong>'+esc(c.front)+'</strong><span>'+esc(c.back)+'</span></div><button class="small outline" data-edit="'+esc(c.id)+'">Editar</button></div>').join('')||'<p class="note">No hay tarjetas que mostrar.</p>';$('#cardlist').querySelectorAll('[data-edit]').forEach(b=>b.onclick=()=>editCard(b.dataset.edit));}
+function renameDeck(id){let d=state.decks.find(d=>d.id===id);modal('<h2>Renombrar mazo</h2><form id="rename-form" class="stack"><label>Nombre<input name="name" required maxlength="80" value="'+esc(d.name)+'"></label><button class="primary">Guardar</button></form>');$('#rename-form').onsubmit=e=>{e.preventDefault();let name=new FormData(e.target).get('name').trim();if(!name)return;d.name=name;save();dlg.close();renderManage()};}
+function editCard(id){let c=state.cards.find(c=>c.id===id);if(!c)return;modal('<h2>Editar tarjeta</h2><form id="edit-form" class="stack"><label>Pregunta<textarea name="front" required>'+esc(c.front)+'</textarea></label><label>Respuesta<textarea name="back" required>'+esc(c.back)+'</textarea></label><label>Mazo<select name="deck">'+deckOptions(c.deck)+'</select></label><button class="primary">Guardar cambios</button></form><button id="remove-card" class="danger full" style="margin-top:12px">Eliminar tarjeta</button>');$('#edit-form').onsubmit=e=>{e.preventDefault();let f=new FormData(e.target),q=f.get('front').trim(),a=f.get('back').trim();if(!q||!a)return;Object.assign(c,{front:q,back:a,deck:f.get('deck')});save();dlg.close();renderManage();toast('Cambios guardados')};$('#remove-card').onclick=()=>confirmAction('Eliminar esta tarjeta','Se perderá su calendario de repaso.',()=>{state.cards=state.cards.filter(x=>x.id!==id);save();renderManage();toast('Tarjeta eliminada')});}
+function confirmAction(title,detail,fn){modal('<h2>'+esc(title)+'</h2><p class="note">'+esc(detail)+'</p><button class="danger full" id="confirm">Confirmar</button>');$('#confirm').onclick=()=>{dlg.close();fn()}}
+function deleteDeck(id){confirmAction('Eliminar mazo','Se eliminarán todas sus tarjetas y sus fechas de repaso.',()=>{state.decks=state.decks.filter(d=>d.id!==id);state.cards=state.cards.filter(c=>c.deck!==id);if(activeDeck===id)session=null;save();manageDeck=state.decks[0]?.id||null;renderManage();toast('Mazo eliminado')})}
+$('#csv-input').onchange=async e=>{let f=e.target.files[0];e.target.value='';if(!f||!importTarget||!state.decks.some(d=>d.id===importTarget))return;try{let rows=L.parseCSV(await f.text());if(!rows.length)throw Error('No encontré filas con pregunta y respuesta.');let keys=new Set(state.cards.filter(c=>c.deck===importTarget).map(c=>JSON.stringify([c.front,c.back]))),count=0;for(let row of rows){let key=JSON.stringify(row);if(!keys.has(key)){state.cards.push(L.mkCard(importTarget,...row));keys.add(key);count++;}}save();renderManage();toast(count+' tarjetas importadas'+(rows.length-count?' · '+(rows.length-count)+' duplicadas omitidas':''))}catch(err){toast(err.message||'No se pudo importar el archivo')}};
+
+function renderStats(){
+  let logs=state.logs,today=todayLogs(),good=logs.filter(l=>l.grade>=2).length,acc=logs.length?Math.round(good/logs.length*100):0;
+  let a=typeof academy==='function'?academy():{events:[],xp:0,shortsSeen:[]};
+  let allTimes=[...logs.map(l=>l.time),...(a.events||[]).map(e=>e.time)];
+  let streak=L.computeStreaks(allTimes);
+  let lvl=L.levelFromXP(a.xp||0);
+  let days=[];
+  for(let i=6;i>=0;i--){
+    let d=new Date();d.setDate(d.getDate()-i);
+    let key=L.dayKey(d.getTime());
+    let count=allTimes.filter(t=>L.dayKey(t)===key).length;
+    days.push([d.toLocaleDateString('es-ES',{weekday:'short'}),count]);
+  }
+  let max=Math.max(1,...days.map(d=>d[1]));
+  let heat=[];
+  for(let i=27;i>=0;i--){
+    let d=new Date();d.setDate(d.getDate()-i);
+    let key=L.dayKey(d.getTime());
+    let c=allTimes.filter(t=>L.dayKey(t)===key).length;
+    let cls=c>=10?'l3':c>=4?'l2':c>=1?'l1':'';
+    heat.push('<div class="heat-cell '+cls+'" title="'+key+': '+c+' acciones">'+d.getDate()+'</div>');
+  }
+  let achievements=[
+    ['🔥','Primera chispa','Completa actividad 1 día',streak.best>=1],
+    ['⚡','Racha de 7 días','Entrena 7 días seguidos',streak.best>=7],
+    ['🧠','Memoria en forma','50 repasos acumulados',logs.length>=50],
+    ['📚','Cazador de palabras','Completa un quiz de vocabulario',(a.events||[]).some(e=>e.type==='quiz'&&e.topic==='vocab')],
+    ['▶','Curioso en Shorts','Guarda 3 Shorts como tarjeta',(a.shortsSaved||[]).length>=3],
+    ['▦','Mente lógica','Resuelve tu primer Sudoku',(a.events||[]).some(e=>e.type==='sudoku')]
+  ];
+  main.innerHTML='<section class="hero"><div class="kicker">NIVEL '+lvl.level+' · '+lvl.xp+' XP</div><div class="big dailynum">🔥 '+streak.current+' '+(streak.current===1?'día':'días')+' de racha</div><p>'+(streak.activeToday?'¡Racha asegurada hoy!':'Completa un repaso, quiz o juego hoy para mantener tu racha.')+' · Mejor racha: '+streak.best+' días</p><div class="progressbar"><span style="width:'+lvl.pct+'%"></span></div><p style="font-size:.82rem">'+lvl.current+' / '+lvl.needed+' XP para el nivel '+(lvl.level+1)+'</p></section><div class="metrics section">'+[['Repasos hoy',today.length],['Aciertos',acc+'%'],['Total tarjetas',state.cards.length],['Aprendidas',state.cards.filter(c=>c.interval>=7).length]].map(([k,v])=>'<div class="metric"><span class="muted">'+k+'</span><b>'+v+'</b></div>').join('')+'</div><div class="panel"><h3>Constancia (últimos 28 días)</h3><div class="heatmap">'+heat.join('')+'</div></div><div class="panel"><h3>Actividad (últimos 7 días)</h3><div class="chart">'+days.map(([day,n])=>'<div class="column"><span>'+n+'</span><div class="bar" style="height:'+Math.max(3,Math.round(n/max*90))+'px"></div><span>'+esc(day)+'</span></div>').join('')+'</div></div><div class="panel"><h3>Logros ('+achievements.filter(x=>x[3]).length+'/'+achievements.length+')</h3><div class="achievements">'+achievements.map(([ic,t,d,ok])=>'<div class="ach '+(ok?'unlocked':'')+'"><div class="ic">'+ic+'</div><div><strong>'+t+'</strong><span>'+d+'</span></div></div>').join('')+'</div></div>'+academyStats();
+}
+function download(name,data,type){let blob=new Blob([data],{type}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download=name.replace(/[\\/:*?"<>|]/g,'-');document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),2000)}
+$('#backup').onclick=()=>{modal('<h2>Copia de seguridad</h2><p class="note"><strong>Estado del guardado:</strong> '+esc(MemoriaStore.label())+'</p><p class="note">Exporta una copia JSON cuando quieras pasar tus mazos a otro dispositivo o asegurar tu progreso.</p><div class="stack"><button id="export" class="primary">Descargar copia completa</button><button id="restore" class="outline">Restaurar copia JSON</button></div>');$('#export').onclick=()=>download('Memoria-copia-'+new Date().toISOString().slice(0,10)+'.json',JSON.stringify(state,null,2),'application/json');$('#restore').onclick=()=>$('#json-input').click()};
+$('#json-input').onchange=async e=>{let f=e.target.files[0];e.target.value='';if(!f)return;try{let s=JSON.parse(await f.text());if(!L.validBackup(s))throw Error('El archivo no es una copia válida de Memoria.');confirmAction('Restaurar copia','Se reemplazarán los mazos y avances de este dispositivo por '+s.cards.length+' tarjetas guardadas en la copia. Exporta primero los datos actuales si quieres conservarlos.',()=>{state=s;session=null;manageDeck=state.decks[0]?.id||null;save();changeView('home');toast('Copia restaurada')})}catch(err){toast(err.message)}};
+
+'use strict';
+let quiz=null,sudokuSelected=-1,pencilMode=false,undoStack=[],sudokuTimer=null,sudokuLast=0,attention=null,attentionTimer=null,mem=null,memTimer=null,matrix=null,matrixTimer=null,shortsFilter='all',shortsOrder=null;
+const difficulty={easy:'Fácil',medium:'Intermedio',hard:'Difícil'};
+
+function academy(){
+  if(!state.academy||typeof state.academy!=='object')state.academy={};
+  let a=state.academy;
+  if(!Array.isArray(a.interests))a.interests=CATALOG.map(t=>t.id);
+  if(!Array.isArray(a.events))a.events=[];
+  if(!a.quizMiss||typeof a.quizMiss!=='object')a.quizMiss={};
+  if(typeof a.xp!=='number')a.xp=0;
+  if(!Array.isArray(a.shortsLiked))a.shortsLiked=[];
+  if(!Array.isArray(a.shortsSaved))a.shortsSaved=[];
+  return a;
+}
+function addXP(amount){
+  const a=academy();
+  a.xp=(a.xp||0)+amount;
+}
+function addEvent(type,extra={},xp=20){
+  academy().events.push({type,time:Date.now(),...extra});
+  addXP(xp);
+  save();
+}
+function dayEvents(){return academy().events.filter(e=>new Date(e.time).toDateString()===new Date().toDateString())}
+function favTopics(){return CATALOG.filter(t=>academy().interests.includes(t.id))}
+function topic(id){
+  let basic=CATALOG.find(t=>t.id===id);if(basic)return basic;
+  if(!id.startsWith('custom:'))return null;
+  let d=state.decks.find(d=>d.id===id.slice(7));if(!d)return null;
+  let cards=state.cards.filter(c=>c.deck===d.id),answers=[...new Set(cards.map(c=>c.back))];
+  if(answers.length<4)return null;
+  return {id,name:d.name,icon:'▤',custom:true,questions:cards.map(c=>[c.front,c.back,...Games.shuffle(answers.filter(x=>x!==c.back)).slice(0,3),'Respuesta de tu propio mazo.'])};
+}
+function leaveAcademy(next){
+  if(view==='sudoku'&&next!=='sudoku'){stopSudoku();save()}
+  if(view==='attention'&&next!=='attention'){clearInterval(attentionTimer);attentionTimer=null;attention=null}
+  if(view==='memory'&&next!=='memory'){clearTimeout(memTimer);memTimer=null;mem=null}
+  if(view==='matrix'&&next!=='matrix'){clearTimeout(matrixTimer);matrixTimer=null;matrix=null}
+}
+function showInterests(){
+  modal('<h2>¿Qué quieres aprender?</h2><p class="note">Elige tus áreas de interés. Puedes cambiarlas siempre.</p><form id="interests">'+CATALOG.map(t=>'<label class="topic-chip"><input type="checkbox" name="theme" value="'+esc(t.id)+'" '+(academy().interests.includes(t.id)?'checked':'')+'> '+esc(t.icon)+' '+esc(t.name)+'</label>').join('')+'<button class="primary full">Guardar intereses</button></form>');
+  $('#interests').onsubmit=e=>{e.preventDefault();let arr=new FormData(e.target).getAll('theme');if(!arr.length){toast('Elige al menos una temática');return}academy().interests=arr;save();dlg.close();render();toast('Intereses guardados')};
+}
+
+function renderDashboard(){
+  let due=L.dueCards(state.cards).length,ev=dayEvents(),a=academy();
+  let allTimes=[...state.logs.map(l=>l.time),...a.events.map(e=>e.time)];
+  let streak=L.computeStreaks(allTimes),lvl=L.levelFromXP(a.xp);
+  let did=[todayLogs().length>0,ev.some(e=>e.type==='short'),ev.some(e=>e.type==='quiz'),ev.some(e=>['sudoku','attention','memory','matrix'].includes(e.type))];
+  let completed=did.filter(Boolean).length;
+  let fav=favTopics();
+  main.innerHTML='<section class="hero"><div class="kicker">PLAN DE HOY · 10–15 MIN</div><div class="big dailynum">'+completed+' / 4</div><p>Memoria, cultura en Shorts, vocabulario y concentración.</p><div class="streak-strip"><span class="streak-pill fire">🔥 '+streak.current+' '+(streak.current===1?'día':'días')+'</span><span class="streak-pill xp">⭐ Nivel '+lvl.level+' · '+lvl.xp+' XP</span></div><button id="daily-next">'+(!did[0]&&due?'Empezar repaso':!did[1]?'Ver Shorts de hoy':!did[2]?'Elegir un quiz':!did[3]?'Entrenar atención':'Explorar más')+'</button></section><div class="section-title"><h2>Tu entrenamiento</h2><span class="badge">'+completed+'/4</span></div><div class="panel">'+[
+    ['▤','Memoria',due+' tarjetas pendientes','Repasar',did[0],'daily-review'],
+    ['▶','Shorts','Píldoras de cultura y vocabulario','Ver',did[1],'daily-shorts'],
+    ['◈','Aprendizaje','Quiz corto de tus temas','Quiz',did[2],'daily-quiz'],
+    ['▦','Concentración','Sudoku, atención o memoria espacial','Entrenar',did[3],'daily-train']
+  ].map(([ic,title,desc,btn,done,id])=>'<div class="daily-line"><div class="daily-icon">'+ic+'</div><div class="info"><strong>'+title+' '+(done?'<span class="donecheck">✓</span>':'')+'</strong><span class="muted">'+desc+'</span></div><button class="outline" id="'+id+'">'+btn+'</button></div>').join('')+'</div><div class="section-title"><h2>Tus temas</h2><button class="small outline" id="interests-btn">Elegir</button></div><div class="tagrow">'+fav.map(t=>'<span class="pill">'+esc(t.icon)+' '+esc(t.name)+'</span>').join('')+'</div><button id="explore" class="primary full" style="margin-top:12px">Explorar aprendizaje</button><p class="note">Entrenamiento para practicar conocimientos, vocabulario y concentración. Las puntuaciones reflejan tu progreso en estos ejercicios.</p>';
+  $('#daily-next').onclick=()=>!did[0]&&due?startStudy(null):!did[1]?changeView('shorts'):!did[2]?changeView('learn'):changeView('train');
+  $('#daily-review').onclick=()=>startStudy(null);
+  $('#daily-shorts').onclick=()=>changeView('shorts');
+  $('#daily-quiz').onclick=()=>changeView('learn');
+  $('#daily-train').onclick=()=>changeView('train');
+  $('#explore').onclick=()=>changeView('learn');
+  $('#interests-btn').onclick=showInterests;
+}
+
+function saveShortAsCard(s){
+  let d=state.decks.find(x=>x.id==='shorts-deck');
+  if(!d){d={id:'shorts-deck',name:'Shorts guardados'};state.decks.push(d);}
+  if(!state.cards.some(c=>c.deck===d.id&&c.front===s.cardQ)){
+    state.cards.push(L.mkCard(d.id,s.cardQ,s.cardA));
+  }
+  const a=academy();
+  if(!a.shortsSaved.includes(s.id)){
+    a.shortsSaved.push(s.id);
+    addEvent('short',{id:s.id},10);
+    toast('Guardado en «Shorts guardados» (+10 XP)');
+  }else{
+    save();
+    toast('Ya está en tu mazo «Shorts guardados»');
+  }
+  renderShorts();
+}
+
+function renderShorts(){
+  const a=academy();
+  if(!shortsOrder)shortsOrder=[...SHORTS];
+  const cats=['all',...new Set(SHORTS.map(s=>s.cat))];
+  const list=shortsFilter==='all'?shortsOrder:shortsOrder.filter(s=>s.cat===shortsFilter);
+  main.innerHTML='<div class="section-title"><h2>Shorts de cultura</h2><button class="small outline" id="shuffle-shorts">Mezclar</button></div><div class="tagrow">'+cats.map(c=>'<button class="small '+(shortsFilter===c?'primary':'outline')+'" data-scat="'+esc(c)+'">'+(c==='all'?'Todos':esc(c))+'</button>').join('')+'</div><div class="shorts-feed" id="shorts-feed">'+list.map((s,idx)=>{
+    const liked=a.shortsLiked.includes(s.id),saved=a.shortsSaved.includes(s.id);
+    return '<article class="short-card" style="background:linear-gradient(155deg,'+s.accent+',#132036)"><div class="short-top"><span class="short-cat">'+esc(s.icon)+' '+esc(s.cat)+'</span><span class="short-cat">'+(idx+1)+' / '+list.length+'</span></div><div class="short-body"><h2>'+esc(s.hook)+'</h2><p>'+esc(s.body)+'</p><div class="short-example">'+esc(s.example)+'</div></div><div class="short-actions"><button data-like="'+esc(s.id)+'" class="'+(liked?'liked':'')+'">'+(liked?'♥ Te gusta':'♡ Me gusta')+'</button><button data-save-short="'+esc(s.id)+'">'+(saved?'✓ En tu mazo':'+ Guardar tarjeta')+'</button></div></article>';
+  }).join('')+'</div><p class="note">Desliza hacia arriba o abajo para pasar de Short. Guarda cualquier dato como tarjeta para repasarlo con repetición espaciada.</p>';
+  $('#shuffle-shorts').onclick=()=>{shortsOrder=Games.shuffle(SHORTS);renderShorts()};
+  main.querySelectorAll('[data-scat]').forEach(b=>b.onclick=()=>{shortsFilter=b.dataset.scat;renderShorts()});
+  main.querySelectorAll('[data-like]').forEach(b=>b.onclick=()=>{
+    const id=b.dataset.like;
+    if(a.shortsLiked.includes(id))a.shortsLiked=a.shortsLiked.filter(x=>x!==id);
+    else{a.shortsLiked.push(id);if(!dayEvents().some(e=>e.type==='short'))addEvent('short',{id},5);}
+    save();renderShorts();
+  });
+  main.querySelectorAll('[data-save-short]').forEach(b=>b.onclick=()=>{
+    const s=SHORTS.find(x=>x.id===b.dataset.saveShort);
+    if(s)saveShortAsCard(s);
+  });
+}
+
+function renderLearn(){
+  const a=academy();
+  main.innerHTML='<div class="section-title"><h2>Aprender</h2><button class="small outline" id="pick-interests">Mis intereses</button></div><p class="muted">Practica por temas, amplía vocabulario y guarda lo que te cuesta en tus mazos.</p><div class="topic-grid">'+[...CATALOG].sort((x,y)=>Number(a.interests.includes(y.id))-Number(a.interests.includes(x.id))).map(t=>{
+    let events=a.events.filter(e=>e.type==='quiz'&&e.topic===t.id),best=events.length?Math.max(...events.map(e=>Math.round(e.correct/e.total*100))):null;
+    return '<article class="topic-card"><div class="symbol">'+esc(t.icon)+'</div><div><h3>'+esc(t.name)+'</h3><p class="muted">'+esc(t.desc)+'</p><p class="note">'+t.questions.length+' preguntas'+(best!==null?' · Mejor: '+best+'%':'')+'</p></div><div class="row"><button data-quiz="'+t.id+'">Quiz</button><button class="outline" data-topic-deck="'+t.id+'">Mazo</button></div></article>';
+  }).join('')+'</div><div class="panel"><h3>Tu propia temática</h3><p class="note">Genera un mazo de cualquier tema o crea un quiz de opción múltiple desde tus propios mazos (mínimo 4 respuestas distintas).</p><button class="outline full" id="make-own">Generar mazo por temática</button><label style="margin-top:12px">Quiz de un mazo personal<select id="custom-quiz">'+deckOptions(manageDeck)+'</select></label><button class="primary full" id="start-custom" '+(!state.decks.length?'disabled':'')+'>Quiz de mi mazo</button></div>';
+  $('#pick-interests').onclick=showInterests;
+  $('#make-own').onclick=openDeckGenerator;
+  $('#start-custom').onclick=()=>{let id=$('#custom-quiz').value;if(topic('custom:'+id))beginQuiz('custom:'+id);else toast('El mazo necesita al menos 4 respuestas distintas.')};
+  main.querySelectorAll('[data-quiz]').forEach(b=>b.onclick=()=>beginQuiz(b.dataset.quiz));
+  main.querySelectorAll('[data-topic-deck]').forEach(b=>b.onclick=()=>topicDeck(b.dataset.topicDeck));
+}
+
+function topicDeck(tid,single=null){
+  const t=topic(tid);if(!t)return;
+  if(t.custom){toast('Esta tarjeta ya está en tu mazo');return;}
+  let d=state.decks.find(d=>d.topic===tid);
+  if(!d){d={id:L.id(),name:t.name,topic:tid};state.decks.push(d)}
+  let entries=single?[single]:t.questions;
+  let n=0;
+  for(let q of entries){
+    if(!state.cards.some(c=>c.deck===d.id&&c.front===q[0])){
+      state.cards.push(L.mkCard(d.id,q[0],q[1]+'\n\n'+q[5]));
+      n++;
+    }
+  }
+  save();
+  toast(n?n+' tarjetas añadidas a '+t.name:'Las tarjetas ya están en el mazo');
+  return d;
+}
+
+function beginQuiz(tid,onlyMissed=false){
+  let t=topic(tid);if(!t)return;
+  let incorrect=academy().quizMiss[tid]||[];
+  let pool=onlyMissed?t.questions.filter(q=>incorrect.includes(q[0])):t.questions;
+  if(!pool.length){toast('No hay errores para repasar');return}
+  let qs=Games.shuffle(pool).slice(0,10);
+  quiz={tid,qs:qs.map(q=>({q,opts:Games.shuffle(q.slice(1,5))})),pos:0,correct:0,chosen:null,finished:false,errors:[]};
+  changeView('quiz');
+}
+
+function renderQuiz(){
+  if(!quiz){changeView('learn');return;}
+  let t=topic(quiz.tid);if(!t){changeView('learn');return;}
+  if(quiz.finished){
+    let pct=Math.round(quiz.correct/quiz.qs.length*100);
+    main.innerHTML='<div class="panel empty"><div class="kicker">'+esc(t.name)+'</div><div class="score-ring">'+pct+'%</div><h2>Quiz completado</h2><p>'+quiz.correct+' / '+quiz.qs.length+' correctas · +'+(10+quiz.correct*3)+' XP</p><div class="stack">'+(quiz.errors.length?'<button id="retry" class="primary">Repasar mis errores</button>'+(t.custom?'':'<button id="save-errors" class="outline">Guardar errores en mazo</button>'):'<button id="retry" class="primary">Otro quiz</button>')+'<button id="quiz-exit" class="outline">Volver a aprender</button></div></div>';
+    $('#retry').onclick=()=>beginQuiz(t.id,quiz.errors.length>0);
+    $('#quiz-exit').onclick=()=>changeView('learn');
+    if($('#save-errors'))$('#save-errors').onclick=()=>{quiz.errors.forEach(q=>topicDeck(t.id,q));toast('Errores guardados en el mazo')};
+    return;
+  }
+  let entry=quiz.qs[quiz.pos],q=entry.q,answered=quiz.chosen!==null,good=quiz.chosen===q[1];
+  main.innerHTML='<div class="section-title"><h2>'+esc(t.icon)+' '+esc(t.name)+'</h2><button id="quiz-exit" class="small outline">Salir</button></div><div class="row"><span class="muted">Pregunta '+(quiz.pos+1)+' de '+quiz.qs.length+'</span><span class="badge" style="text-align:right">'+quiz.correct+' correctas</span></div><div class="progressbar"><span style="width:'+Math.round((quiz.pos+(answered?1:0))/quiz.qs.length*100)+'%"></span></div><div class="panel"><div class="quizprompt">'+esc(q[0])+'</div><div class="quizopts">'+entry.opts.map((o,i)=>'<button data-answer="'+i+'" '+(answered?'disabled':'')+' class="'+(answered?(o===q[1]?'selected-good':o===quiz.chosen?'selected-bad':''):'')+'">'+esc(o)+'</button>').join('')+'</div>'+(answered?'<div class="feedback '+(good?'':'bad')+'"><strong>'+(good?'¡Correcto!':'Respuesta: '+esc(q[1]))+'</strong><p>'+esc(q[5])+'</p></div><div class="row"><button class="outline" id="save-q">Guardar tarjeta</button><button class="primary" id="next-q">'+(quiz.pos===quiz.qs.length-1?'Ver resultado':'Siguiente')+'</button></div>':'')+'</div>';
+  $('#quiz-exit').onclick=()=>changeView('learn');
+  main.querySelectorAll('[data-answer]').forEach(b=>b.onclick=()=>{
+    if(quiz.chosen!==null)return;
+    quiz.chosen=entry.opts[+b.dataset.answer];
+    let miss=academy().quizMiss[t.id]||[];
+    if(quiz.chosen===q[1]){quiz.correct++;academy().quizMiss[t.id]=miss.filter(x=>x!==q[0]);}
+    else{quiz.errors.push(q);academy().quizMiss[t.id]=[...new Set([...miss,q[0]])];}
+    save();renderQuiz();
+  });
+  if(answered){
+    if($('#save-q'))$('#save-q').onclick=()=>topicDeck(t.id,q);
+    $('#next-q').onclick=()=>{
+      if(quiz.pos===quiz.qs.length-1){quiz.finished=true;addEvent('quiz',{topic:t.id,correct:quiz.correct,total:quiz.qs.length},10+quiz.correct*3);renderQuiz()}
+      else{quiz.pos++;quiz.chosen=null;renderQuiz()}
+    };
+  }
+}
+
+function renderTrain(){
+  let p=academy().sudoku;
+  main.innerHTML='<h2>Entrenamiento mental</h2><p class="muted">Ejercicios breves para entrenar atención sostenida, memoria visual y razonamiento.</p><div class="panel section" style="margin-top:14px"><div class="row"><div><div class="kicker">LÓGICA</div><h2 style="margin:5px 0">Sudoku</h2><p class="muted">Cuadrículas 9×9, solución única, anotaciones y atajos de teclado.</p></div><div style="font-size:42px;flex:0">▦</div></div>'+(p&&!p.done?'<button class="primary full" id="continue-sudoku" style="margin:12px 0">Continuar '+difficulty[p.level]+'</button>':'')+'<label style="margin-top:12px">Nuevo sudoku<select id="sudoku-level"><option value="easy">Fácil</option><option value="medium">Intermedio</option><option value="hard">Difícil</option></select></label><button class="outline full" id="new-sudoku">Generar sudoku</button></div><div class="game-grid"><article class="game-tile"><div class="symbol">🎯</div><h3>Atención selectiva</h3><p>Elige el color de la tinta, no la palabra. 30 segundos.</p><button id="start-attention">Jugar</button></article><article class="game-tile"><div class="symbol">🔢</div><h3>Memoria de trabajo</h3><p>Recuerda secuencias numéricas en orden normal o inverso.</p><button id="start-memory">Jugar</button></article><article class="game-tile"><div class="symbol">🧩</div><h3>Memoria espacial</h3><p>Recuerda qué casillas se iluminan en la cuadrícula.</p><button id="start-matrix">Jugar</button></article></div>';
+  if($('#continue-sudoku'))$('#continue-sudoku').onclick=()=>{sudokuSelected=-1;undoStack=[];changeView('sudoku')};
+  $('#new-sudoku').onclick=()=>{let lvl=$('#sudoku-level').value;let fn=()=>{academy().sudoku=Games.generate(lvl);sudokuSelected=-1;undoStack=[];pencilMode=false;save();changeView('sudoku')};if(p&&!p.done)confirmAction('Empezar otro sudoku','Se reemplazará la partida actual.',fn);else fn()};
+  $('#start-attention').onclick=()=>{attention={stage:'intro'};changeView('attention')};
+  $('#start-memory').onclick=()=>{mem={stage:'intro',level:3,best:0,reverse:false};changeView('memory')};
+  $('#start-matrix').onclick=()=>{matrix={stage:'intro',level:1,best:0};changeView('matrix')};
+}
+
+function formatTime(n){return Math.floor(n/60)+':'+String(n%60).padStart(2,'0')}
+function stopSudoku(){if(sudokuTimer){clearInterval(sudokuTimer);sudokuTimer=null;let p=academy().sudoku;if(p&&!p.done&&sudokuLast){p.elapsed+=Math.floor((Date.now()-sudokuLast)/1000);sudokuLast=0}}}
+function startSudokuTimer(){if(sudokuTimer||academy().sudoku?.done)return;sudokuLast=Date.now();sudokuTimer=setInterval(()=>{let p=academy().sudoku;if(!p||view!=='sudoku'){stopSudoku();return}let t=$('#sudoku-time');if(t)t.textContent=formatTime(p.elapsed+Math.floor((Date.now()-sudokuLast)/1000));if(Date.now()-sudokuLast>=10000){p.elapsed+=Math.floor((Date.now()-sudokuLast)/1000);sudokuLast=Date.now();save()}},1000)}
+function renderSudoku(){
+  let p=academy().sudoku;if(!p){changeView('train');return}
+  let conflicts=Games.conflicts(p.cells),related=sudokuSelected<0?[]:Games.neighbors[sudokuSelected],selectedVal=p.cells[sudokuSelected];
+  main.innerHTML='<div class="section-title"><h2>Sudoku '+difficulty[p.level]+'</h2><button class="small outline" id="leave-sudoku">Salir</button></div><div class="row"><span class="badge" id="sudoku-time">'+formatTime(p.elapsed+(sudokuLast?Math.floor((Date.now()-sudokuLast)/1000):0))+'</span><span class="muted" style="text-align:right">'+p.cells.filter(n=>!n).length+' libres · '+p.hints+' pistas</span></div>'+(p.done?'<div class="feedback"><strong>¡Sudoku completado!</strong> Tiempo: '+formatTime(p.elapsed)+' · +50 XP.</div>':'')+'<div class="sudoku-board" role="group" aria-label="Tablero Sudoku">'+p.cells.map((v,i)=>{let classes=[p.givens[i]?'given':'',related.includes(i)?'related':'',selectedVal&&v===selectedVal?'same':'',i===sudokuSelected?'sel':'',conflicts[i]?'conflict':''].join(' ');let note=(!v&&p.notes[i]?.length)?'<span class="pencil">'+Games.range(9).map(j=>'<span>'+(p.notes[i].includes(j+1)?j+1:'')+'</span>').join('')+'</span>':'';return '<button class="'+classes+'" data-cell="'+i+'" aria-label="Fila '+(Math.floor(i/9)+1)+', columna '+(i%9+1)+', '+(v||'vacía')+'">'+(v||note||'')+'</button>'}).join('')+'</div><div class="numpad">'+Games.range(9).map(n=>'<button data-num="'+(n+1)+'" '+(p.done?'disabled':'')+'>'+(n+1)+'</button>').join('')+'</div><div class="game-tools"><button id="erase" class="outline" '+(p.done?'disabled':'')+'>Borrar</button><button id="pencil" class="outline '+(pencilMode?'mode-active':'')+'" '+(p.done?'disabled':'')+'>Notas</button><button id="undo" class="outline" '+(p.done||!undoStack.length?'disabled':'')+'>Deshacer</button><button id="hint" class="outline" '+(p.done?'disabled':'')+'>Pista</button></div><button id="check-sudoku" class="primary full">'+(p.done?'Volver a entrenar':'Comprobar')+'</button>';
+  $('#leave-sudoku').onclick=()=>changeView('train');
+  main.querySelectorAll('[data-cell]').forEach(b=>b.onclick=()=>{sudokuSelected=+b.dataset.cell;renderSudoku()});
+  main.querySelectorAll('[data-num]').forEach(b=>b.onclick=()=>setSudoku(+b.dataset.num));
+  $('#erase').onclick=()=>setSudoku(0);
+  $('#pencil').onclick=()=>{pencilMode=!pencilMode;renderSudoku()};
+  $('#undo').onclick=()=>{let old=undoStack.pop();if(old){p.cells[old.i]=old.v;p.notes[old.i]=old.notes;save();renderSudoku()}};
+  $('#hint').onclick=()=>{if(p.done)return;let i=sudokuSelected;if(i<0||p.givens[i]||p.cells[i]===p.answer[i])i=p.cells.findIndex((v,j)=>!p.givens[j]&&v!==p.answer[j]);if(i<0)return;sudokuSelected=i;let old=pencilMode;pencilMode=false;p.hints++;setSudoku(p.answer[i]);pencilMode=old;renderSudoku()};
+  $('#check-sudoku').onclick=()=>{if(p.done){changeView('train');return}if(Games.isSolved(p.cells))finishSudoku();else toast(conflicts.some(Boolean)?'Hay números repetidos.':p.cells.some(v=>!v)?'Todavía quedan casillas vacías.':'Revisa las casillas.');};
+  startSudokuTimer();
+}
+function setSudoku(n){let p=academy().sudoku,i=sudokuSelected;if(!p||p.done||i<0||p.givens[i]){if(i<0)toast('Selecciona una casilla vacía');return}undoStack.push({i,v:p.cells[i],notes:[...p.notes[i]]});if(pencilMode&&n){if(p.cells[i])p.cells[i]=0;let a=p.notes[i];p.notes[i]=a.includes(n)?a.filter(x=>x!==n):[...a,n]}else{p.cells[i]=n;p.notes[i]=[]}save();if(Games.isSolved(p.cells))finishSudoku();else renderSudoku()}
+function finishSudoku(){let p=academy().sudoku;if(p.done)return;stopSudoku();p.done=true;addEvent('sudoku',{level:p.level,seconds:p.elapsed,hints:p.hints},50);renderSudoku();}
+
+const COLORS=[['ROJO','#b91f3f'],['AZUL','#205ccc'],['VERDE','#10805d'],['MORADO','#783ab3']];
+function newAttentionQ(){let ink=Math.floor(Math.random()*4),word=Math.floor(Math.random()*4);attention.ink=ink;attention.word=word;attention.options=Games.shuffle([0,1,2,3]);}
+function renderAttention(){
+  if(!attention)attention={stage:'intro'};
+  if(attention.stage==='intro'){
+    main.innerHTML='<h2>Atención selectiva</h2><div class="panel"><h3>La tinta manda</h3><p class="note">Si la palabra es <b style="color:#205ccc">ROJO</b> escrita en azul, debes pulsar AZUL. Acierta tantas como puedas en 30 segundos.</p><button class="primary full" id="attention-go">Empezar</button></div><button class="outline full" id="training-back">Volver</button>';
+    $('#attention-go').onclick=()=>{attention={stage:'play',ends:Date.now()+30000,correct:0,total:0,streak:0,bestStreak:0};newAttentionQ();renderAttention();attentionTimer=setInterval(()=>{if(!attention||attention.stage!=='play')return;let left=Math.max(0,attention.ends-Date.now());if(!left){finishAttention();return}if($('#attention-time'))$('#attention-time').textContent=Math.ceil(left/1000)+' s';if($('#attention-progress'))$('#attention-progress').style.width=left/300+'%';},100)};
+    $('#training-back').onclick=()=>changeView('train');
+    return;
+  }
+  if(attention.stage==='done'){
+    main.innerHTML='<div class="panel empty"><div class="kicker">Atención selectiva</div><div class="score-ring">'+attention.correct+'</div><h2>Aciertos</h2><p>'+attention.correct+' de '+attention.total+' · '+(attention.total?Math.round(attention.correct/attention.total*100):0)+'% precisión · Mejor racha: '+attention.bestStreak+' · +20 XP</p><div class="stack"><button id="again" class="primary">Repetir</button><button id="training-back" class="outline">Volver</button></div></div>';
+    $('#again').onclick=()=>{attention={stage:'intro'};renderAttention()};
+    $('#training-back').onclick=()=>changeView('train');
+    return;
+  }
+  let left=Math.max(0,attention.ends-Date.now());if(!left){finishAttention();return}
+  main.innerHTML='<div class="section-title"><h2>¿De qué color es la tinta?</h2><button id="training-back" class="small outline">Salir</button></div><div class="row"><span id="attention-time" class="badge">'+Math.ceil(left/1000)+' s</span><span class="muted" style="text-align:right">'+attention.correct+' aciertos · 🔥 '+attention.streak+'</span></div><div class="timebar" style="margin:12px 0"><div id="attention-progress" style="width:'+left/300+'%"></div></div><div class="panel"><p class="reaction-word" style="color:'+COLORS[attention.ink][1]+'">'+COLORS[attention.word][0]+'</p><div class="quizopts">'+attention.options.map(i=>'<button data-ink="'+i+'">'+COLORS[i][0]+'</button>').join('')+'</div></div>';
+  $('#training-back').onclick=()=>changeView('train');
+  main.querySelectorAll('[data-ink]').forEach(b=>b.onclick=()=>{
+    if(Date.now()>=attention.ends){finishAttention();return}
+    attention.total++;
+    if(+b.dataset.ink===attention.ink){attention.correct++;attention.streak++;if(attention.streak>attention.bestStreak)attention.bestStreak=attention.streak;}
+    else attention.streak=0;
+    newAttentionQ();renderAttention();
+  });
+}
+function finishAttention(){if(!attention||attention.stage!=='play')return;clearInterval(attentionTimer);attentionTimer=null;attention.stage='done';addEvent('attention',{correct:attention.correct,total:attention.total},20);renderAttention()}
+
+function startMemoryRound(){
+  if(!mem)return;
+  mem.sequence=Array.from({length:mem.level},()=>Math.floor(Math.random()*10)).join('');
+  mem.stage='show';
+  renderMemory();
+  memTimer=setTimeout(()=>{if(mem&&view==='memory'){mem.stage='input';renderMemory()}},Math.max(1800,mem.level*600));
+}
+function renderMemory(){
+  if(!mem)mem={stage:'intro',level:3,best:0,reverse:false};
+  if(mem.stage==='intro'){
+    main.innerHTML='<h2>Memoria de trabajo</h2><div class="panel"><h3>Secuencias numéricas</h3><p class="note">Memoriza los números que aparecen y escríbelos cuando se oculten. El modo inverso exige mayor concentración.</p><label class="topic-chip"><input type="checkbox" id="mem-rev" '+(mem.reverse?'checked':'')+'> Modo inverso (escribirlos al revés)</label><button class="primary full" id="mem-go">Empezar</button></div><button class="outline full" id="training-back">Volver</button>';
+    $('#mem-rev').onchange=e=>{mem.reverse=e.target.checked};
+    $('#mem-go').onclick=startMemoryRound;
+    $('#training-back').onclick=()=>changeView('train');
+    return;
+  }
+  let done=mem.stage==='done',success=mem.stage==='correct';
+  let expected=mem.reverse?mem.sequence.split('').reverse().join(''):mem.sequence;
+  main.innerHTML='<div class="section-title"><h2>Secuencias'+(mem.reverse?' (inverso)':'')+'</h2><button class="small outline" id="training-back">Salir</button></div><span class="badge">'+mem.level+' dígitos · Récord sesión: '+mem.best+'</span><div class="panel" style="margin-top:12px">'+(mem.stage==='show'?'<p class="muted">Memoriza</p><p class="memory-number">'+esc(mem.sequence)+'</p>':mem.stage==='input'?'<form id="mem-form"><p class="muted">'+(mem.reverse?'Escribe la secuencia AL REVÉS':'Escribe la secuencia completa')+'</p><input class="memory-input" name="answer" inputmode="numeric" pattern="[0-9]+" maxlength="'+mem.level+'" required placeholder="···" autocomplete="off"><button class="primary full" style="margin-top:15px">Comprobar</button></form>':success?'<div class="empty"><div class="symbol">✓</div><h2>¡Correcto!</h2><button id="next-mem" class="primary full">Siguiente nivel</button></div>':'<div class="empty"><h2>Fin de la sesión</h2><p>Respuesta esperada: <strong>'+esc(expected)+'</strong>. Has alcanzado '+mem.best+' dígitos · +20 XP.</p><button id="next-mem" class="primary full">Volver a empezar</button></div>')+'</div>';
+  $('#training-back').onclick=()=>changeView('train');
+  if($('#mem-form'))$('#mem-form').onsubmit=e=>{
+    e.preventDefault();
+    let answer=new FormData(e.target).get('answer');
+    if(answer===expected){mem.best=mem.level;if(mem.level>=12){mem.stage='done';addEvent('memory',{best:mem.best},20)}else mem.stage='correct'}
+    else{mem.stage='done';addEvent('memory',{best:mem.best},20)}
+    renderMemory();
+  };
+  if($('#next-mem'))$('#next-mem').onclick=()=>{if(done)mem={stage:'intro',level:3,best:0,reverse:mem.reverse};else mem.level++;startMemoryRound()};
+}
+
+function startMatrixRound(){
+  const g=Games.generateMatrix(matrix.level);
+  matrix={...matrix,...g,stage:'show',picked:[],wrong:-1};
+  renderMatrix();
+  matrixTimer=setTimeout(()=>{if(matrix&&view==='matrix'){matrix.stage='play';renderMatrix()}},1300+matrix.level*220);
+}
+function renderMatrix(){
+  if(!matrix)matrix={stage:'intro',level:1,best:0};
+  if(matrix.stage==='intro'){
+    main.innerHTML='<h2>Memoria espacial</h2><div class="panel"><h3>Matriz visual</h3><p class="note">Observa qué casillas se iluminan durante unos instantes y vuelve a pulsarlas. Cada nivel aumenta la dificultad.</p><button class="primary full" id="matrix-go">Empezar</button></div><button class="outline full" id="training-back">Volver</button>';
+    $('#matrix-go').onclick=startMatrixRound;
+    $('#training-back').onclick=()=>changeView('train');
+    return;
+  }
+  const total=matrix.size*matrix.size;
+  main.innerHTML='<div class="section-title"><h2>Memoria espacial</h2><button class="small outline" id="training-back">Salir</button></div><span class="badge">Nivel '+matrix.level+' · '+matrix.targets.length+' casillas · Récord: '+matrix.best+'</span><div class="panel" style="margin-top:12px"><p class="muted">'+(matrix.stage==='show'?'Memoriza las casillas iluminadas':matrix.stage==='play'?'Pulsa las '+matrix.targets.length+' casillas':'')+'</p><div class="matrix-grid" style="grid-template-columns:repeat('+matrix.size+',1fr)">'+Games.range(total).map(i=>{
+    let cls='matrix-cell';
+    if(matrix.stage==='show'&&matrix.targets.includes(i))cls+=' lit';
+    else if(matrix.stage==='done'&&matrix.targets.includes(i)&&!matrix.picked.includes(i))cls+=' lit';
+    if(matrix.picked.includes(i))cls+=' picked';
+    if(matrix.wrong===i)cls+=' wrong';
+    return '<button class="'+cls+'" data-mcell="'+i+'" '+(matrix.stage!=='play'?'disabled':'')+' aria-label="Casilla '+(i+1)+'"></button>';
+  }).join('')+'</div>'+(matrix.stage==='correct'?'<button id="next-matrix" class="primary full">Siguiente nivel</button>':matrix.stage==='done'?'<p class="note" style="text-align:center">Fin de la sesión · Nivel alcanzado: '+matrix.best+' · +20 XP</p><button id="next-matrix" class="primary full">Volver a empezar</button>':'')+'</div>';
+  $('#training-back').onclick=()=>changeView('train');
+  main.querySelectorAll('[data-mcell]').forEach(b=>b.onclick=()=>{
+    if(matrix.stage!=='play')return;
+    const i=+b.dataset.mcell;
+    if(matrix.picked.includes(i))return;
+    if(matrix.targets.includes(i)){
+      matrix.picked.push(i);
+      if(matrix.picked.length===matrix.targets.length){
+        matrix.best=matrix.level;
+        matrix.stage='correct';
+      }
+    }else{
+      matrix.wrong=i;
+      matrix.stage='done';
+      addEvent('matrix',{best:matrix.best},20);
+    }
+    renderMatrix();
+  });
+  if($('#next-matrix'))$('#next-matrix').onclick=()=>{
+    if(matrix.stage==='done')matrix={stage:'intro',level:1,best:0};
+    else matrix.level++;
+    startMatrixRound();
+  };
+}
+
+function academyStats(){
+  let a=academy(),ev=a.events,quizEv=ev.filter(e=>e.type==='quiz'),s=ev.filter(e=>e.type==='sudoku'),att=ev.filter(e=>e.type==='attention'),m=ev.filter(e=>e.type==='memory'),mx=ev.filter(e=>e.type==='matrix');
+  return '<section class="section" style="margin-top:24px"><h2>Aprendizaje y entrenamiento</h2><div class="metrics">'+[
+    ['Quizzes terminados',quizEv.length],
+    ['Sudokus resueltos',s.length],
+    ['Mejor atención',att.length?Math.max(...att.map(x=>x.correct)):'–'],
+    ['Récord dígitos',m.length?Math.max(...m.map(x=>x.best)):'–'],
+    ['Memoria espacial',mx.length?'Nv. '+Math.max(...mx.map(x=>x.best)):'–'],
+    ['Shorts guardados',(a.shortsSaved||[]).length]
+  ].map(([k,v])=>'<div class="metric"><span class="muted">'+k+'</span><b>'+v+'</b></div>').join('')+'</div></section><div class="panel"><h3>Por temática</h3>'+CATALOG.map(t=>{let q=quizEv.filter(e=>e.topic===t.id);let total=q.reduce((n,e)=>n+e.total,0),correct=q.reduce((n,e)=>n+e.correct,0);return '<div class="daily-line"><div class="info"><strong>'+esc(t.icon)+' '+esc(t.name)+'</strong><span class="muted">'+(total?correct+'/'+total+' aciertos':'Sin quizzes todavía')+'</span></div><span class="badge">'+(total?Math.round(correct/total*100)+'%':'–')+'</span></div>'}).join('')+'</div>';
+}
+
+window.addEventListener('pagehide',()=>{if(view==='sudoku'){stopSudoku();save()}});
+document.addEventListener('visibilitychange',()=>{if(view==='sudoku'){if(document.hidden){stopSudoku();save()}else startSudokuTimer()}});
+academy();save();render();
+
+'use strict';
+const PERSONAL_DECK='personal';
+let syncRunning=false;
+function personalState(){if(!state.personal||typeof state.personal!=='object')state.personal={seen:[]};if(!Array.isArray(state.personal.seen))state.personal.seen=[];return state.personal}
+function ensurePersonalDeck(){let d=state.decks.find(d=>d.id===PERSONAL_DECK);if(!d){d={id:PERSONAL_DECK,name:'Mazo personal'};state.decks.push(d);}return d;}
+function importPersonalCards(cards){const p=personalState(),seen=new Set(p.seen);let n=0;for(let c of cards){if(!c||typeof c.id!=='string'||typeof c.front!=='string'||typeof c.back!=='string')continue;let id='personal-card-'+c.id;if(seen.has(c.id))continue;seen.add(c.id);if(state.cards.some(x=>x.id===id))continue;ensurePersonalDeck();state.cards.push({...L.mkCard(PERSONAL_DECK,c.front,c.back),id,source:'personal-inbox',category:c.topic||'General'});n++}p.seen=[...seen];return n}
+const FIRST_PERSONAL_CARD={"id": "example-learning-card", "front": "¿Cuántos minutos hay en una hora?", "back": "60 minutos.", "topic": "Cultura general", "createdAt": "2026-01-01T00:00:00Z"};
+async function syncPersonal(show=false){
+ if(window.MEMORIA_LOCAL_ONLY || location.protocol==='file:'){if(show)toast('Modo local: añade tarjetas o importa un CSV desde Mazos.');return;}if(syncRunning)return;syncRunning=true;let n=0;try{
+ const res=await fetch('/api/page-cards',{method:'POST',headers:{'Content-Type':'application/json'},body:'{}',credentials:'same-origin',cache:'no-store'});
+ const data=await res.json();if(!res.ok){
+ if(show&&data.connectPath){modal('<h2>Conectar tu mazo personal</h2><p class="note">Inicia sesión con tu cuenta para leer tus tarjetas guardadas.</p><a class="subtle-link" href="'+esc(data.connectPath)+'" target="_top">Conectar cuenta</a>');return}
+ throw Error(data.error||'No se pudo leer el mazo personal.')}
+ if(!Array.isArray(data.cards))throw Error('Formato inválido.');
+ n+=importPersonalCards(data.cards);ensurePersonalDeck();personalState().lastSynced=Date.now();save();
+ if((view==='home'||view==='decks')&&(n||show))render();if(show)toast(n?n+' tarjetas nuevas en tu mazo personal':'Mazo personal actualizado');
+ }catch(e){if(show)toast('No se pudo sincronizar. Conservas tus tarjetas locales.');}finally{syncRunning=false}}
+const wasMissing=!state.decks.some(d=>d.id===PERSONAL_DECK);ensurePersonalDeck();personalState();importPersonalCards([FIRST_PERSONAL_CARD]);save();if(wasMissing&&view==='decks')render();syncPersonal();
+window.addEventListener('focus',()=>syncPersonal());document.addEventListener('visibilitychange',()=>{if(!document.hidden)syncPersonal()});
+
+
+MemoriaStore.loadAsync(KEY).then(raw => {
+  if (!raw) return;
+  try {
+    const s = JSON.parse(raw);
+    if (L.validBackup(s)) {
+      state = s;
+      manageDeck = state.decks[0]?.id || null;
+      academy();
+      render();
+    }
+  } catch {}
+});
+
+</script>
+</body>
+</html>
